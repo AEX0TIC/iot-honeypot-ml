@@ -1,0 +1,62 @@
+# Git
+.git
+.gitignore
+.gitattributes
+
+# Python
+__pycache__
+*.pyc
+*.pyo
+*.egg-info
+dist
+build
+.Python
+
+# Virtual environments
+venv
+env
+ENV
+
+# IDE
+.vscode
+.idea
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Testing
+.pytest_cache
+.coverage
+htmlcov
+
+# Documentation
+docs/_build
+site
+
+# Large data files (will be mounted as volumes)
+data/
+dataset/*.csv
+dataset/*.npz
+logs/
+models/*.h5
+cowrie_logs/
+
+# Development
+.env
+.env.local
+TODO.md
+notes/
+
+# Backups
+*_backup*
+*_old*
+*.bak
+
+# Temporary
+*.tmp
+*.temp
+.~*

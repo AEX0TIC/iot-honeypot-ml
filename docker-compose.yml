@@ -1,0 +1,91 @@
+version: '3.8'
+
+services:
+  # Cowrie Honeypot
+  cowrie:
+    image: cowrie/cowrie:latest
+    container_name: iot-honeypot-cowrie
+    ports:
+      - "2222:2222"      # SSH
+      - "2223:2223"      # Telnet
+    volumes:
+      - cowrie_data:/data/cowrie/log
+      - cowrie_downloads:/data/cowrie/downloads
+    environment:
+      - COWRIE_HOSTNAME=iot-honeypot
+    networks:
+      - iot-honeypot-network
+    restart: unless-stopped
+
+  # ML Inference Service
+  ml-inference:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: iot-honeypot-ml
+    depends_on:
+      - cowrie
+    volumes:
+      # Mount Cowrie logs
+      - cowrie_data:/data/cowrie/log:ro
+      # Mount data directories
+      - ./dataset:/app/dataset
+      - ./logs:/app/logs
+      - ./models:/app/models:ro
+      # Mount GPIO device (Raspberry Pi only)
+      - /dev/mem:/dev/mem:rw
+      - /dev/gpiomem:/dev/gpiomem:rw
+    environment:
+      - DEPLOYMENT_MODE=production
+      - COWRIE_LOG_PATH=/data/cowrie/log/cowrie.json
+      - DATASET_PATH=/app/dataset/honeypot_dataset.csv
+      - GROUND_TRUTH_LOG=/app/dataset/ground_truth.jsonl
+      - LOG_FILE=/app/logs/inference.jsonl
+    networks:
+      - iot-honeypot-network
+    restart: unless-stopped
+    # Note: Comment out on non-Raspberry Pi systems
+    # privileged: true  # Required for GPIO access on RPi
+
+  # Prometheus Metrics Exporter (Optional)
+  prometheus:
+    image: prom/prometheus:latest
+    container_name: iot-honeypot-prometheus
+    volumes:
+      - ./config/prometheus.yml:/etc/prometheus/prometheus.yml:ro
+      - prometheus_data:/prometheus
+    ports:
+      - "9090:9090"
+    command:
+      - '--config.file=/etc/prometheus/prometheus.yml'
+    networks:
+      - iot-honeypot-network
+    restart: unless-stopped
+
+  # Grafana Dashboards (Optional)
+  grafana:
+    image: grafana/grafana:latest
+    container_name: iot-honeypot-grafana
+    depends_on:
+      - prometheus
+    ports:
+      - "3000:3000"
+    volumes:
+      - grafana_data:/var/lib/grafana
+      - ./config/grafana/provisioning:/etc/grafana/provisioning:ro
+    environment:
+      - GF_SECURITY_ADMIN_PASSWORD=admin
+      - GF_SECURITY_ALLOW_EMBED_INIT_STATUS_OK=true
+    networks:
+      - iot-honeypot-network
+    restart: unless-stopped
+
+volumes:
+  cowrie_data:
+  cowrie_downloads:
+  prometheus_data:
+  grafana_data:
+
+networks:
+  iot-honeypot-network:
+    driver: bridge

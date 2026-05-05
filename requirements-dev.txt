@@ -1,0 +1,70 @@
+# Development dependencies for IoT Honeypot ML
+# Install with: pip install -r requirements-dev.txt
+
+# Testing
+pytest>=7.0
+pytest-cov>=4.0
+pytest-xdist>=3.0  # Parallel test execution
+pytest-timeout>=2.1
+
+# Code quality
+black>=22.0         # Code formatting
+flake8>=5.0         # Linting
+flake8-docstrings   # Docstring coverage
+isort>=5.0          # Import sorting
+mypy>=0.990         # Type checking
+pylint>=2.0         # Additional linting
+
+# Pre-commit hooks
+pre-commit>=2.20
+
+# Documentation
+sphinx>=5.0         # Documentation generator
+sphinx-rtd-theme   # ReadTheDocs theme
+sphinx-autodoc-typehints  # Type hint support
+mkdocs>=1.4         # Alternative documentation
+mkdocs-material     # Material theme for mkdocs
+
+# Development utilities
+ipython>=8.0        # Enhanced Python shell
+jupyter>=1.0        # Jupyter notebooks
+notebook>=6.0       # Classic notebook interface
+jupyterlab>=3.0     # JupyterLab
+
+# Profiling & Debugging
+memory-profiler>=0.60     # Memory profiling
+line-profiler>=4.0        # Line-by-line profiling
+py-spy>=0.3.14            # Sampling profiler
+debugpy>=1.6              # Debug protocol
+
+# Version management
+bump2version>=1.0   # Semantic versioning
+
+# Package building
+build>=0.9
+twine>=4.0
+wheel>=0.37
+
+# Dependency analysis
+pipdeptree>=3.0     # Dependency tree visualization
+pip-audit>=1.1      # Security vulnerability audit
+
+# Configuration management
+python-dotenv>=0.20 # .env file support
+
+# Additional ML tools
+optuna>=3.0         # Hyperparameter tuning
+wandb>=0.13         # Experiment tracking
+tensorboard>=2.10   # TensorFlow visualization
+
+# Code coverage
+coverage>=7.0       # Coverage measurement
+coveralls>=3.1      # Coveralls integration
+
+# Notes:
+# - Testing: pytest, pytest-cov for coverage
+# - Code quality: black, flake8, mypy, pylint
+# - Documentation: sphinx, mkdocs
+# - Profiling: memory-profiler, line-profiler
+# - ML experiments: wandb, optuna, tensorboard
+# - Security: pip-audit for dependency vulnerabilities
