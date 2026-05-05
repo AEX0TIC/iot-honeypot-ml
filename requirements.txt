@@ -1,0 +1,11 @@
+# ── Training (Windows / VS Code) ──
+pandas>=1.5
+numpy>=1.23
+scikit-learn>=1.2
+tensorflow>=2.12
+joblib>=1.2
+
+# ── Deployment (Raspberry Pi) ──
+# tflite-runtime        # install on Pi only: pip install tflite-runtime
+# pi-ina219             # INA219 sensor library (Pi only)
+# RPi.GPIO              # GPIO access (Pi only)
