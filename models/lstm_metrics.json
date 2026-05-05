@@ -1,0 +1,56 @@
+{
+  "model": "LSTM",
+  "accuracy": 0.9925,
+  "epochs_trained": 30,
+  "lstm_units": 64,
+  "dense_units": 32,
+  "dropout": 0.3,
+  "train_samples": 1600,
+  "test_samples": 400,
+  "timestamp": "2026-02-07T15:16:04.700456",
+  "classification_report": {
+    "benign": {
+      "precision": 0.9937888198757764,
+      "recall": 1.0,
+      "f1-score": 0.9968847352024922,
+      "support": 160.0
+    },
+    "brute_force": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 80.0
+    },
+    "command_injection": {
+      "precision": 1.0,
+      "recall": 0.9833333333333333,
+      "f1-score": 0.9915966386554622,
+      "support": 60.0
+    },
+    "malware_download": {
+      "precision": 1.0,
+      "recall": 0.975,
+      "f1-score": 0.9873417721518988,
+      "support": 40.0
+    },
+    "reconnaissance": {
+      "precision": 0.9672131147540983,
+      "recall": 0.9833333333333333,
+      "f1-score": 0.9752066115702479,
+      "support": 60.0
+    },
+    "accuracy": 0.9925,
+    "macro avg": {
+      "precision": 0.992200386925975,
+      "recall": 0.9883333333333333,
+      "f1-score": 0.9902059515160202,
+      "support": 400.0
+    },
+    "weighted avg": {
+      "precision": 0.9925974951634252,
+      "recall": 0.9925,
+      "f1-score": 0.9925085588300433,
+      "support": 400.0
+    }
+  }
+}

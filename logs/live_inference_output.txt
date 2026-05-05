@@ -1,0 +1,1012 @@
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+
+=======================================================
+  IoT Honeypot ML — Inference Engine
+  Mode     : LIVE
+  Interval : 5s
+  Models   : /home/cpu1029/iot-honeypot-ml/models
+  Logs     : /home/cpu1029/iot-honeypot-ml/logs
+=======================================================
+
+[RF] Model loaded successfully
+[LSTM] TFLite model loaded successfully
+
+--- Cycle 1 ---
+[cowrie_parser] Parsed 99 events from /home/cpu1029/iot-honeypot-ml/logs/cowrie_all.json
+
+=======================================================
+  Timestamp : 2026-02-08T13:42:32.749434
+  RF Label  : brute_force  (conf: 30.00%)
+  LSTM Label: command_injection  (conf: 40.25%)
+  Sensor    : temp=0.0C  V=0.868  mA=-0.2  mW=0.0
+  Cowrie    : logins=0  failed=0  cmds=0  IPs=0
+=======================================================
+
+--- Cycle 2 ---
+[cowrie_parser] Parsed 99 events from /home/cpu1029/iot-honeypot-ml/logs/cowrie_all.json
+
+=======================================================
+  Timestamp : 2026-02-08T13:42:38.068428
+  RF Label  : brute_force  (conf: 30.00%)
+  LSTM Label: command_injection  (conf: 40.25%)
+  Sensor    : temp=0.0C  V=0.868  mA=-0.3  mW=0.0
+  Cowrie    : logins=0  failed=0  cmds=0  IPs=0
+=======================================================
+
+--- Cycle 3 ---
+[cowrie_parser] Parsed 99 events from /home/cpu1029/iot-honeypot-ml/logs/cowrie_all.json
+
+=======================================================
+  Timestamp : 2026-02-08T13:42:43.353052
+  RF Label  : brute_force  (conf: 30.00%)
+  LSTM Label: command_injection  (conf: 40.25%)
+  Sensor    : temp=0.0C  V=0.868  mA=-0.1  mW=0.0
+  Cowrie    : logins=0  failed=0  cmds=0  IPs=0
+=======================================================
+
+--- Cycle 4 ---
+[cowrie_parser] Parsed 99 events from /home/cpu1029/iot-honeypot-ml/logs/cowrie_all.json
+
+=======================================================
+  Timestamp : 2026-02-08T13:42:48.612985
+  RF Label  : brute_force  (conf: 30.00%)
+  LSTM Label: command_injection  (conf: 40.25%)
+  Sensor    : temp=0.0C  V=0.864  mA=-0.1  mW=0.0
+  Cowrie    : logins=0  failed=0  cmds=0  IPs=0
+=======================================================
+
+--- Cycle 5 ---
+[cowrie_parser] Parsed 99 events from /home/cpu1029/iot-honeypot-ml/logs/cowrie_all.json
+
+=======================================================
+  Timestamp : 2026-02-08T13:42:53.860334
+  RF Label  : brute_force  (conf: 30.00%)
+  LSTM Label: command_injection  (conf: 40.25%)
+  Sensor    : temp=0.0C  V=0.868  mA=0.0  mW=0.0
+  Cowrie    : logins=0  failed=0  cmds=0  IPs=0
+=======================================================
+
+--- Cycle 6 ---
+[cowrie_parser] Parsed 99 events from /home/cpu1029/iot-honeypot-ml/logs/cowrie_all.json
+
+=======================================================
+  Timestamp : 2026-02-08T13:42:59.104298
+  RF Label  : brute_force  (conf: 30.00%)
+  LSTM Label: command_injection  (conf: 40.25%)
+  Sensor    : temp=0.0C  V=0.868  mA=-0.3  mW=0.0
+  Cowrie    : logins=0  failed=0  cmds=0  IPs=0
+=======================================================
+
+--- Cycle 7 ---
+[cowrie_parser] Parsed 99 events from /home/cpu1029/iot-honeypot-ml/logs/cowrie_all.json
+
+=======================================================
+  Timestamp : 2026-02-08T13:43:04.348351
+  RF Label  : brute_force  (conf: 30.00%)
+  LSTM Label: command_injection  (conf: 40.25%)
+  Sensor    : temp=0.0C  V=0.868  mA=-0.1  mW=0.0
+  Cowrie    : logins=0  failed=0  cmds=0  IPs=0
+=======================================================
+
+--- Cycle 8 ---
+[cowrie_parser] Parsed 99 events from /home/cpu1029/iot-honeypot-ml/logs/cowrie_all.json
+
+=======================================================
+  Timestamp : 2026-02-08T13:43:09.595050
+  RF Label  : brute_force  (conf: 30.00%)
+  LSTM Label: command_injection  (conf: 40.25%)
+  Sensor    : temp=0.0C  V=0.868  mA=-0.1  mW=0.0
+  Cowrie    : logins=0  failed=0  cmds=0  IPs=0
+=======================================================
+
+--- Cycle 9 ---
+[cowrie_parser] Parsed 99 events from /home/cpu1029/iot-honeypot-ml/logs/cowrie_all.json
+
+=======================================================
+  Timestamp : 2026-02-08T13:43:14.836220
+  RF Label  : brute_force  (conf: 30.00%)
+  LSTM Label: command_injection  (conf: 40.25%)
+  Sensor    : temp=0.0C  V=0.872  mA=0.1  mW=0.0
+  Cowrie    : logins=0  failed=0  cmds=0  IPs=0
+=======================================================
+
+--- Cycle 10 ---
+[cowrie_parser] Parsed 99 events from /home/cpu1029/iot-honeypot-ml/logs/cowrie_all.json
+
+=======================================================
+  Timestamp : 2026-02-08T13:43:20.084307
+  RF Label  : brute_force  (conf: 30.00%)
+  LSTM Label: command_injection  (conf: 40.25%)
+  Sensor    : temp=0.0C  V=0.868  mA=-0.2  mW=0.0
+  Cowrie    : logins=0  failed=0  cmds=0  IPs=0
+=======================================================
+
+--- Cycle 11 ---
+[cowrie_parser] Parsed 99 events from /home/cpu1029/iot-honeypot-ml/logs/cowrie_all.json
+
+=======================================================
+  Timestamp : 2026-02-08T13:43:25.412503
+  RF Label  : brute_force  (conf: 30.00%)
+  LSTM Label: command_injection  (conf: 40.25%)
+  Sensor    : temp=0.0C  V=0.868  mA=-0.3  mW=0.0
+  Cowrie    : logins=0  failed=0  cmds=0  IPs=0
+=======================================================
+
+--- Cycle 12 ---
+[cowrie_parser] Parsed 99 events from /home/cpu1029/iot-honeypot-ml/logs/cowrie_all.json
+
+=======================================================
+  Timestamp : 2026-02-08T13:43:30.660190
+  RF Label  : brute_force  (conf: 30.00%)
+  LSTM Label: command_injection  (conf: 40.25%)
+  Sensor    : temp=0.0C  V=0.868  mA=0.1  mW=0.0
+  Cowrie    : logins=0  failed=0  cmds=0  IPs=0
+=======================================================
+
+--- Cycle 13 ---
+[cowrie_parser] Parsed 99 events from /home/cpu1029/iot-honeypot-ml/logs/cowrie_all.json
+
+=======================================================
+  Timestamp : 2026-02-08T13:43:35.992417
+  RF Label  : brute_force  (conf: 30.00%)
+  LSTM Label: command_injection  (conf: 40.25%)
+  Sensor    : temp=0.0C  V=0.868  mA=-0.5  mW=0.0
+  Cowrie    : logins=0  failed=0  cmds=0  IPs=0
+=======================================================
+
+--- Cycle 14 ---
+[cowrie_parser] Parsed 99 events from /home/cpu1029/iot-honeypot-ml/logs/cowrie_all.json
+
+=======================================================
+  Timestamp : 2026-02-08T13:43:41.239681
+  RF Label  : brute_force  (conf: 30.00%)
+  LSTM Label: command_injection  (conf: 40.25%)
+  Sensor    : temp=0.0C  V=0.868  mA=-0.2  mW=0.0
+  Cowrie    : logins=0  failed=0  cmds=0  IPs=0
+=======================================================
+
+--- Cycle 15 ---
+[cowrie_parser] Parsed 99 events from /home/cpu1029/iot-honeypot-ml/logs/cowrie_all.json
+
+=======================================================
+  Timestamp : 2026-02-08T13:43:46.488058
+  RF Label  : brute_force  (conf: 30.00%)
+  LSTM Label: command_injection  (conf: 40.25%)
+  Sensor    : temp=0.0C  V=0.868  mA=-0.3  mW=0.0
+  Cowrie    : logins=0  failed=0  cmds=0  IPs=0
+=======================================================
+
+--- Cycle 16 ---
+[cowrie_parser] Parsed 99 events from /home/cpu1029/iot-honeypot-ml/logs/cowrie_all.json
+
+=======================================================
+  Timestamp : 2026-02-08T13:43:51.732253
+  RF Label  : brute_force  (conf: 30.00%)
+  LSTM Label: command_injection  (conf: 40.25%)
+  Sensor    : temp=0.0C  V=0.868  mA=-0.1  mW=0.0
+  Cowrie    : logins=0  failed=0  cmds=0  IPs=0
+=======================================================
+
+--- Cycle 17 ---
+[cowrie_parser] Parsed 99 events from /home/cpu1029/iot-honeypot-ml/logs/cowrie_all.json
+
+=======================================================
+  Timestamp : 2026-02-08T13:43:56.980094
+  RF Label  : brute_force  (conf: 30.00%)
+  LSTM Label: command_injection  (conf: 40.25%)
+  Sensor    : temp=0.0C  V=0.868  mA=-0.4  mW=0.0
+  Cowrie    : logins=0  failed=0  cmds=0  IPs=0
+=======================================================
+
+--- Cycle 18 ---
+[cowrie_parser] Parsed 99 events from /home/cpu1029/iot-honeypot-ml/logs/cowrie_all.json
+
+=======================================================
+  Timestamp : 2026-02-08T13:44:02.224244
+  RF Label  : brute_force  (conf: 30.00%)
+  LSTM Label: command_injection  (conf: 40.25%)
+  Sensor    : temp=0.0C  V=0.868  mA=-0.1  mW=0.0
+  Cowrie    : logins=0  failed=0  cmds=0  IPs=0
+=======================================================
+
+--- Cycle 19 ---
+[cowrie_parser] Parsed 99 events from /home/cpu1029/iot-honeypot-ml/logs/cowrie_all.json
+
+=======================================================
+  Timestamp : 2026-02-08T13:44:07.472209
+  RF Label  : brute_force  (conf: 30.00%)
+  LSTM Label: command_injection  (conf: 40.25%)
+  Sensor    : temp=0.0C  V=0.868  mA=0.0  mW=0.0
+  Cowrie    : logins=0  failed=0  cmds=0  IPs=0
+=======================================================
+
+--- Cycle 20 ---
+[cowrie_parser] Parsed 99 events from /home/cpu1029/iot-honeypot-ml/logs/cowrie_all.json
+
+=======================================================
+  Timestamp : 2026-02-08T13:44:12.724259
+  RF Label  : brute_force  (conf: 30.00%)
+  LSTM Label: command_injection  (conf: 40.25%)
+  Sensor    : temp=0.0C  V=0.872  mA=-0.3  mW=0.0
+  Cowrie    : logins=0  failed=0  cmds=0  IPs=0
+=======================================================
+
+--- Cycle 21 ---
+[cowrie_parser] Parsed 99 events from /home/cpu1029/iot-honeypot-ml/logs/cowrie_all.json
+
+=======================================================
+  Timestamp : 2026-02-08T13:44:18.055469
+  RF Label  : brute_force  (conf: 30.00%)
+  LSTM Label: command_injection  (conf: 40.25%)
+  Sensor    : temp=0.0C  V=0.868  mA=-0.2  mW=0.0
+  Cowrie    : logins=0  failed=0  cmds=0  IPs=0
+=======================================================
+
+--- Cycle 22 ---
+[cowrie_parser] Parsed 99 events from /home/cpu1029/iot-honeypot-ml/logs/cowrie_all.json
+
+=======================================================
+  Timestamp : 2026-02-08T13:44:23.384314
+  RF Label  : brute_force  (conf: 30.00%)
+  LSTM Label: command_injection  (conf: 40.25%)
+  Sensor    : temp=0.0C  V=0.864  mA=-0.1  mW=0.0
+  Cowrie    : logins=0  failed=0  cmds=0  IPs=0
+=======================================================
+
+--- Cycle 23 ---
+[cowrie_parser] Parsed 99 events from /home/cpu1029/iot-honeypot-ml/logs/cowrie_all.json
+
+=======================================================
+  Timestamp : 2026-02-08T13:44:28.640650
+  RF Label  : brute_force  (conf: 30.00%)
+  LSTM Label: command_injection  (conf: 40.25%)
+  Sensor    : temp=0.0C  V=0.864  mA=-0.1  mW=0.0
+  Cowrie    : logins=0  failed=0  cmds=0  IPs=0
+=======================================================
+
+--- Cycle 24 ---
+[cowrie_parser] Parsed 99 events from /home/cpu1029/iot-honeypot-ml/logs/cowrie_all.json
+
+=======================================================
+  Timestamp : 2026-02-08T13:44:33.888586
+  RF Label  : brute_force  (conf: 30.00%)
+  LSTM Label: command_injection  (conf: 40.25%)
+  Sensor    : temp=0.0C  V=0.868  mA=-0.1  mW=0.0
+  Cowrie    : logins=0  failed=0  cmds=0  IPs=0
+=======================================================
+
+--- Cycle 25 ---
+[cowrie_parser] Parsed 99 events from /home/cpu1029/iot-honeypot-ml/logs/cowrie_all.json
+
+=======================================================
+  Timestamp : 2026-02-08T13:44:39.132610
+  RF Label  : brute_force  (conf: 30.00%)
+  LSTM Label: command_injection  (conf: 40.25%)
+  Sensor    : temp=0.0C  V=0.872  mA=-0.1  mW=0.0
+  Cowrie    : logins=0  failed=0  cmds=0  IPs=0
+=======================================================
+
+--- Cycle 26 ---
+[cowrie_parser] Parsed 99 events from /home/cpu1029/iot-honeypot-ml/logs/cowrie_all.json
+
+=======================================================
+  Timestamp : 2026-02-08T13:44:44.380526
+  RF Label  : brute_force  (conf: 30.00%)
+  LSTM Label: command_injection  (conf: 40.25%)
+  Sensor    : temp=0.0C  V=0.868  mA=0.1  mW=0.0
+  Cowrie    : logins=0  failed=0  cmds=0  IPs=0
+=======================================================
+
+--- Cycle 27 ---
+[cowrie_parser] Parsed 99 events from /home/cpu1029/iot-honeypot-ml/logs/cowrie_all.json
+
+=======================================================
+  Timestamp : 2026-02-08T13:44:49.624571
+  RF Label  : brute_force  (conf: 30.00%)
+  LSTM Label: command_injection  (conf: 40.25%)
+  Sensor    : temp=0.0C  V=0.872  mA=-0.1  mW=0.0
+  Cowrie    : logins=0  failed=0  cmds=0  IPs=0
+=======================================================
+
+--- Cycle 28 ---
+[cowrie_parser] Parsed 99 events from /home/cpu1029/iot-honeypot-ml/logs/cowrie_all.json
+
+=======================================================
+  Timestamp : 2026-02-08T13:44:54.872499
+  RF Label  : brute_force  (conf: 30.00%)
+  LSTM Label: command_injection  (conf: 40.25%)
+  Sensor    : temp=0.0C  V=0.864  mA=-0.1  mW=0.0
+  Cowrie    : logins=0  failed=0  cmds=0  IPs=0
+=======================================================
+
+--- Cycle 29 ---
+[cowrie_parser] Parsed 99 events from /home/cpu1029/iot-honeypot-ml/logs/cowrie_all.json
+
+=======================================================
+  Timestamp : 2026-02-08T13:45:00.116601
+  RF Label  : brute_force  (conf: 30.00%)
+  LSTM Label: command_injection  (conf: 40.25%)
+  Sensor    : temp=0.0C  V=0.872  mA=-0.2  mW=0.0
+  Cowrie    : logins=0  failed=0  cmds=0  IPs=0
+=======================================================
+
+--- Cycle 30 ---
+[cowrie_parser] Parsed 99 events from /home/cpu1029/iot-honeypot-ml/logs/cowrie_all.json
+
+=======================================================
+  Timestamp : 2026-02-08T13:45:05.363854
+  RF Label  : brute_force  (conf: 30.00%)
+  LSTM Label: command_injection  (conf: 40.25%)
+  Sensor    : temp=0.0C  V=0.868  mA=-0.1  mW=0.0
+  Cowrie    : logins=0  failed=0  cmds=0  IPs=0
+=======================================================
+
+--- Cycle 31 ---
+[cowrie_parser] Parsed 99 events from /home/cpu1029/iot-honeypot-ml/logs/cowrie_all.json
+
+=======================================================
+  Timestamp : 2026-02-08T13:45:10.680629
+  RF Label  : brute_force  (conf: 30.00%)
+  LSTM Label: command_injection  (conf: 40.25%)
+  Sensor    : temp=0.0C  V=0.868  mA=-0.3  mW=0.0
+  Cowrie    : logins=0  failed=0  cmds=0  IPs=0
+=======================================================
+
+--- Cycle 32 ---
+[cowrie_parser] Parsed 99 events from /home/cpu1029/iot-honeypot-ml/logs/cowrie_all.json
+
+=======================================================
+  Timestamp : 2026-02-08T13:45:15.928164
+  RF Label  : brute_force  (conf: 30.00%)
+  LSTM Label: command_injection  (conf: 40.25%)
+  Sensor    : temp=0.0C  V=0.868  mA=-0.1  mW=0.0
+  Cowrie    : logins=0  failed=0  cmds=0  IPs=0
+=======================================================
+
+--- Cycle 33 ---
+[cowrie_parser] Parsed 99 events from /home/cpu1029/iot-honeypot-ml/logs/cowrie_all.json
+
+=======================================================
+  Timestamp : 2026-02-08T13:45:21.280306
+  RF Label  : brute_force  (conf: 30.00%)
+  LSTM Label: command_injection  (conf: 40.25%)
+  Sensor    : temp=0.0C  V=0.864  mA=-0.3  mW=0.0
+  Cowrie    : logins=0  failed=0  cmds=0  IPs=0
+=======================================================
+
+--- Cycle 34 ---
+[cowrie_parser] Parsed 99 events from /home/cpu1029/iot-honeypot-ml/logs/cowrie_all.json
+
+=======================================================
+  Timestamp : 2026-02-08T13:45:26.524464
+  RF Label  : brute_force  (conf: 30.00%)
+  LSTM Label: command_injection  (conf: 40.25%)
+  Sensor    : temp=0.0C  V=0.868  mA=0.0  mW=0.0
+  Cowrie    : logins=0  failed=0  cmds=0  IPs=0
+=======================================================
+
+--- Cycle 35 ---
+[cowrie_parser] Parsed 99 events from /home/cpu1029/iot-honeypot-ml/logs/cowrie_all.json
+
+=======================================================
+  Timestamp : 2026-02-08T13:45:31.772478
+  RF Label  : brute_force  (conf: 30.00%)
+  LSTM Label: command_injection  (conf: 40.25%)
+  Sensor    : temp=0.0C  V=0.868  mA=-0.3  mW=0.0
+  Cowrie    : logins=0  failed=0  cmds=0  IPs=0
+=======================================================
+
+--- Cycle 36 ---
+[cowrie_parser] Parsed 99 events from /home/cpu1029/iot-honeypot-ml/logs/cowrie_all.json
+
+=======================================================
+  Timestamp : 2026-02-08T13:45:37.016463
+  RF Label  : brute_force  (conf: 30.00%)
+  LSTM Label: command_injection  (conf: 40.25%)
+  Sensor    : temp=0.0C  V=0.868  mA=-0.4  mW=0.0
+  Cowrie    : logins=0  failed=0  cmds=0  IPs=0
+=======================================================
+
+--- Cycle 37 ---
+[cowrie_parser] Parsed 99 events from /home/cpu1029/iot-honeypot-ml/logs/cowrie_all.json
+
+=======================================================
+  Timestamp : 2026-02-08T13:45:42.264480
+  RF Label  : brute_force  (conf: 30.00%)
+  LSTM Label: command_injection  (conf: 40.25%)
+  Sensor    : temp=0.0C  V=0.872  mA=-0.3  mW=0.0
+  Cowrie    : logins=0  failed=0  cmds=0  IPs=0
+=======================================================
+
+--- Cycle 38 ---
+[cowrie_parser] Parsed 99 events from /home/cpu1029/iot-honeypot-ml/logs/cowrie_all.json
+
+=======================================================
+  Timestamp : 2026-02-08T13:45:47.508543
+  RF Label  : brute_force  (conf: 30.00%)
+  LSTM Label: command_injection  (conf: 40.25%)
+  Sensor    : temp=0.0C  V=0.868  mA=0.0  mW=0.0
+  Cowrie    : logins=0  failed=0  cmds=0  IPs=0
+=======================================================
+
+--- Cycle 39 ---
+[cowrie_parser] Parsed 99 events from /home/cpu1029/iot-honeypot-ml/logs/cowrie_all.json
+
+=======================================================
+  Timestamp : 2026-02-08T13:45:52.756481
+  RF Label  : brute_force  (conf: 30.00%)
+  LSTM Label: command_injection  (conf: 40.25%)
+  Sensor    : temp=0.0C  V=0.868  mA=-0.1  mW=0.0
+  Cowrie    : logins=0  failed=0  cmds=0  IPs=0
+=======================================================
+
+--- Cycle 40 ---
+[cowrie_parser] Parsed 99 events from /home/cpu1029/iot-honeypot-ml/logs/cowrie_all.json
+
+=======================================================
+  Timestamp : 2026-02-08T13:45:58.048541
+  RF Label  : brute_force  (conf: 30.00%)
+  LSTM Label: command_injection  (conf: 40.25%)
+  Sensor    : temp=0.0C  V=0.872  mA=-0.3  mW=0.0
+  Cowrie    : logins=0  failed=0  cmds=0  IPs=0
+=======================================================
+
+--- Cycle 41 ---
+[cowrie_parser] Parsed 99 events from /home/cpu1029/iot-honeypot-ml/logs/cowrie_all.json
+
+=======================================================
+  Timestamp : 2026-02-08T13:46:03.296232
+  RF Label  : brute_force  (conf: 30.00%)
+  LSTM Label: command_injection  (conf: 40.25%)
+  Sensor    : temp=0.0C  V=0.872  mA=0.0  mW=0.0
+  Cowrie    : logins=0  failed=0  cmds=0  IPs=0
+=======================================================
+
+--- Cycle 42 ---
+[cowrie_parser] Parsed 99 events from /home/cpu1029/iot-honeypot-ml/logs/cowrie_all.json
+
+=======================================================
+  Timestamp : 2026-02-08T13:46:08.544080
+  RF Label  : brute_force  (conf: 30.00%)
+  LSTM Label: command_injection  (conf: 40.25%)
+  Sensor    : temp=0.0C  V=0.868  mA=-0.2  mW=0.0
+  Cowrie    : logins=0  failed=0  cmds=0  IPs=0
+=======================================================
+
+--- Cycle 43 ---
+[cowrie_parser] Parsed 99 events from /home/cpu1029/iot-honeypot-ml/logs/cowrie_all.json
+
+=======================================================
+  Timestamp : 2026-02-08T13:46:13.788257
+  RF Label  : brute_force  (conf: 30.00%)
+  LSTM Label: command_injection  (conf: 40.25%)
+  Sensor    : temp=0.0C  V=0.868  mA=-0.1  mW=0.0
+  Cowrie    : logins=0  failed=0  cmds=0  IPs=0
+=======================================================
+
+--- Cycle 44 ---
+[cowrie_parser] Parsed 99 events from /home/cpu1029/iot-honeypot-ml/logs/cowrie_all.json
+
+=======================================================
+  Timestamp : 2026-02-08T13:46:19.036099
+  RF Label  : brute_force  (conf: 30.00%)
+  LSTM Label: command_injection  (conf: 40.25%)
+  Sensor    : temp=0.0C  V=0.872  mA=-0.3  mW=0.0
+  Cowrie    : logins=0  failed=0  cmds=0  IPs=0
+=======================================================
+
+--- Cycle 45 ---
+[cowrie_parser] Parsed 99 events from /home/cpu1029/iot-honeypot-ml/logs/cowrie_all.json
+
+=======================================================
+  Timestamp : 2026-02-08T13:46:24.280178
+  RF Label  : brute_force  (conf: 30.00%)
+  LSTM Label: command_injection  (conf: 40.25%)
+  Sensor    : temp=0.0C  V=0.868  mA=-0.4  mW=0.0
+  Cowrie    : logins=0  failed=0  cmds=0  IPs=0
+=======================================================
+
+--- Cycle 46 ---
+[cowrie_parser] Parsed 99 events from /home/cpu1029/iot-honeypot-ml/logs/cowrie_all.json
+
+=======================================================
+  Timestamp : 2026-02-08T13:46:29.528196
+  RF Label  : brute_force  (conf: 30.00%)
+  LSTM Label: command_injection  (conf: 40.25%)
+  Sensor    : temp=0.0C  V=0.872  mA=-0.1  mW=0.0
+  Cowrie    : logins=0  failed=0  cmds=0  IPs=0
+=======================================================
+
+--- Cycle 47 ---
+[cowrie_parser] Parsed 99 events from /home/cpu1029/iot-honeypot-ml/logs/cowrie_all.json
+
+=======================================================
+  Timestamp : 2026-02-08T13:46:34.772175
+  RF Label  : brute_force  (conf: 30.00%)
+  LSTM Label: command_injection  (conf: 40.25%)
+  Sensor    : temp=0.0C  V=0.872  mA=-0.2  mW=0.0
+  Cowrie    : logins=0  failed=0  cmds=0  IPs=0
+=======================================================
+
+--- Cycle 48 ---
+[cowrie_parser] Parsed 99 events from /home/cpu1029/iot-honeypot-ml/logs/cowrie_all.json
+
+=======================================================
+  Timestamp : 2026-02-08T13:46:40.016215
+  RF Label  : brute_force  (conf: 30.00%)
+  LSTM Label: command_injection  (conf: 40.25%)
+  Sensor    : temp=0.0C  V=0.872  mA=-0.2  mW=0.0
+  Cowrie    : logins=0  failed=0  cmds=0  IPs=0
+=======================================================
+
+--- Cycle 49 ---
+[cowrie_parser] Parsed 99 events from /home/cpu1029/iot-honeypot-ml/logs/cowrie_all.json
+
+=======================================================
+  Timestamp : 2026-02-08T13:46:45.344215
+  RF Label  : brute_force  (conf: 30.00%)
+  LSTM Label: command_injection  (conf: 40.25%)
+  Sensor    : temp=0.0C  V=0.868  mA=-0.3  mW=0.0
+  Cowrie    : logins=0  failed=0  cmds=0  IPs=0
+=======================================================
+
+--- Cycle 50 ---
+[cowrie_parser] Parsed 99 events from /home/cpu1029/iot-honeypot-ml/logs/cowrie_all.json
+
+=======================================================
+  Timestamp : 2026-02-08T13:46:50.592162
+  RF Label  : brute_force  (conf: 30.00%)
+  LSTM Label: command_injection  (conf: 40.25%)
+  Sensor    : temp=0.0C  V=0.868  mA=-0.3  mW=0.0
+  Cowrie    : logins=0  failed=0  cmds=0  IPs=0
+=======================================================
+
+--- Cycle 51 ---
+[cowrie_parser] Parsed 99 events from /home/cpu1029/iot-honeypot-ml/logs/cowrie_all.json
+
+=======================================================
+  Timestamp : 2026-02-08T13:46:55.900640
+  RF Label  : brute_force  (conf: 30.00%)
+  LSTM Label: command_injection  (conf: 40.25%)
+  Sensor    : temp=0.0C  V=0.868  mA=-0.1  mW=0.0
+  Cowrie    : logins=0  failed=0  cmds=0  IPs=0
+=======================================================
+
+--- Cycle 52 ---
+[cowrie_parser] Parsed 99 events from /home/cpu1029/iot-honeypot-ml/logs/cowrie_all.json
+
+=======================================================
+  Timestamp : 2026-02-08T13:47:01.144529
+  RF Label  : brute_force  (conf: 30.00%)
+  LSTM Label: command_injection  (conf: 40.25%)
+  Sensor    : temp=0.0C  V=0.868  mA=-0.3  mW=0.0
+  Cowrie    : logins=0  failed=0  cmds=0  IPs=0
+=======================================================
+
+--- Cycle 53 ---
+[cowrie_parser] Parsed 99 events from /home/cpu1029/iot-honeypot-ml/logs/cowrie_all.json
+
+=======================================================
+  Timestamp : 2026-02-08T13:47:06.396216
+  RF Label  : brute_force  (conf: 30.00%)
+  LSTM Label: command_injection  (conf: 40.25%)
+  Sensor    : temp=0.0C  V=0.872  mA=0.1  mW=0.0
+  Cowrie    : logins=0  failed=0  cmds=0  IPs=0
+=======================================================
+
+--- Cycle 54 ---
+[cowrie_parser] Parsed 99 events from /home/cpu1029/iot-honeypot-ml/logs/cowrie_all.json
+
+=======================================================
+  Timestamp : 2026-02-08T13:47:11.647064
+  RF Label  : brute_force  (conf: 30.00%)
+  LSTM Label: command_injection  (conf: 40.25%)
+  Sensor    : temp=0.0C  V=0.868  mA=0.0  mW=0.0
+  Cowrie    : logins=0  failed=0  cmds=0  IPs=0
+=======================================================
+
+--- Cycle 55 ---
+[cowrie_parser] Parsed 99 events from /home/cpu1029/iot-honeypot-ml/logs/cowrie_all.json
+
+=======================================================
+  Timestamp : 2026-02-08T13:47:16.888281
+  RF Label  : brute_force  (conf: 30.00%)
+  LSTM Label: command_injection  (conf: 40.25%)
+  Sensor    : temp=0.0C  V=0.868  mA=-0.1  mW=0.0
+  Cowrie    : logins=0  failed=0  cmds=0  IPs=0
+=======================================================
+
+--- Cycle 56 ---
+[cowrie_parser] Parsed 99 events from /home/cpu1029/iot-honeypot-ml/logs/cowrie_all.json
+
+=======================================================
+  Timestamp : 2026-02-08T13:47:22.132306
+  RF Label  : brute_force  (conf: 30.00%)
+  LSTM Label: command_injection  (conf: 40.25%)
+  Sensor    : temp=0.0C  V=0.868  mA=0.0  mW=0.0
+  Cowrie    : logins=0  failed=0  cmds=0  IPs=0
+=======================================================
+
+--- Cycle 57 ---
+[cowrie_parser] Parsed 99 events from /home/cpu1029/iot-honeypot-ml/logs/cowrie_all.json
+
+=======================================================
+  Timestamp : 2026-02-08T13:47:27.380109
+  RF Label  : brute_force  (conf: 30.00%)
+  LSTM Label: command_injection  (conf: 40.25%)
+  Sensor    : temp=0.0C  V=0.872  mA=-0.2  mW=0.0
+  Cowrie    : logins=0  failed=0  cmds=0  IPs=0
+=======================================================
+
+--- Cycle 58 ---
+[cowrie_parser] Parsed 99 events from /home/cpu1029/iot-honeypot-ml/logs/cowrie_all.json
+
+=======================================================
+  Timestamp : 2026-02-08T13:47:32.736362
+  RF Label  : brute_force  (conf: 30.00%)
+  LSTM Label: command_injection  (conf: 40.25%)
+  Sensor    : temp=0.0C  V=0.872  mA=0.1  mW=0.0
+  Cowrie    : logins=0  failed=0  cmds=0  IPs=0
+=======================================================
+
+--- Cycle 59 ---
+[cowrie_parser] Parsed 99 events from /home/cpu1029/iot-honeypot-ml/logs/cowrie_all.json
+
+=======================================================
+  Timestamp : 2026-02-08T13:47:37.984201
+  RF Label  : brute_force  (conf: 30.00%)
+  LSTM Label: command_injection  (conf: 40.25%)
+  Sensor    : temp=0.0C  V=0.872  mA=-0.2  mW=0.0
+  Cowrie    : logins=0  failed=0  cmds=0  IPs=0
+=======================================================
+
+--- Cycle 60 ---
+[cowrie_parser] Parsed 99 events from /home/cpu1029/iot-honeypot-ml/logs/cowrie_all.json
+
+=======================================================
+  Timestamp : 2026-02-08T13:47:43.312190
+  RF Label  : brute_force  (conf: 30.00%)
+  LSTM Label: command_injection  (conf: 40.25%)
+  Sensor    : temp=0.0C  V=0.872  mA=0.0  mW=0.0
+  Cowrie    : logins=0  failed=0  cmds=0  IPs=0
+=======================================================
+
+--- Cycle 61 ---
+[cowrie_parser] Parsed 99 events from /home/cpu1029/iot-honeypot-ml/logs/cowrie_all.json
+
+=======================================================
+  Timestamp : 2026-02-08T13:47:48.560102
+  RF Label  : brute_force  (conf: 30.00%)
+  LSTM Label: command_injection  (conf: 40.25%)
+  Sensor    : temp=0.0C  V=0.868  mA=0.0  mW=0.0
+  Cowrie    : logins=0  failed=0  cmds=0  IPs=0
+=======================================================
+
+--- Cycle 62 ---
+[cowrie_parser] Parsed 99 events from /home/cpu1029/iot-honeypot-ml/logs/cowrie_all.json
+
+=======================================================
+  Timestamp : 2026-02-08T13:47:53.808141
+  RF Label  : brute_force  (conf: 30.00%)
+  LSTM Label: command_injection  (conf: 40.25%)
+  Sensor    : temp=0.0C  V=0.872  mA=0.0  mW=0.0
+  Cowrie    : logins=0  failed=0  cmds=0  IPs=0
+=======================================================
+
+--- Cycle 63 ---
+[cowrie_parser] Parsed 99 events from /home/cpu1029/iot-honeypot-ml/logs/cowrie_all.json
+
+=======================================================
+  Timestamp : 2026-02-08T13:47:59.072226
+  RF Label  : brute_force  (conf: 30.00%)
+  LSTM Label: command_injection  (conf: 40.25%)
+  Sensor    : temp=0.0C  V=0.868  mA=-0.1  mW=0.0
+  Cowrie    : logins=0  failed=0  cmds=0  IPs=0
+=======================================================
+
+--- Cycle 64 ---
+[cowrie_parser] Parsed 99 events from /home/cpu1029/iot-honeypot-ml/logs/cowrie_all.json
+
+=======================================================
+  Timestamp : 2026-02-08T13:48:04.320183
+  RF Label  : brute_force  (conf: 30.00%)
+  LSTM Label: command_injection  (conf: 40.25%)
+  Sensor    : temp=0.0C  V=0.868  mA=-0.4  mW=0.0
+  Cowrie    : logins=0  failed=0  cmds=0  IPs=0
+=======================================================
+
+--- Cycle 65 ---
+[cowrie_parser] Parsed 99 events from /home/cpu1029/iot-honeypot-ml/logs/cowrie_all.json
+
+=======================================================
+  Timestamp : 2026-02-08T13:48:09.564192
+  RF Label  : brute_force  (conf: 30.00%)
+  LSTM Label: command_injection  (conf: 40.25%)
+  Sensor    : temp=0.0C  V=0.872  mA=-0.3  mW=0.0
+  Cowrie    : logins=0  failed=0  cmds=0  IPs=0
+=======================================================
+
+--- Cycle 66 ---
+[cowrie_parser] Parsed 99 events from /home/cpu1029/iot-honeypot-ml/logs/cowrie_all.json
+
+=======================================================
+  Timestamp : 2026-02-08T13:48:14.811177
+  RF Label  : brute_force  (conf: 30.00%)
+  LSTM Label: command_injection  (conf: 40.25%)
+  Sensor    : temp=0.0C  V=0.868  mA=-0.6  mW=0.0
+  Cowrie    : logins=0  failed=0  cmds=0  IPs=0
+=======================================================
+
+--- Cycle 67 ---
+[cowrie_parser] Parsed 99 events from /home/cpu1029/iot-honeypot-ml/logs/cowrie_all.json
+
+=======================================================
+  Timestamp : 2026-02-08T13:48:20.052540
+  RF Label  : brute_force  (conf: 30.00%)
+  LSTM Label: command_injection  (conf: 40.25%)
+  Sensor    : temp=0.0C  V=0.872  mA=-0.2  mW=0.0
+  Cowrie    : logins=0  failed=0  cmds=0  IPs=0
+=======================================================
+
+--- Cycle 68 ---
+[cowrie_parser] Parsed 99 events from /home/cpu1029/iot-honeypot-ml/logs/cowrie_all.json
+
+=======================================================
+  Timestamp : 2026-02-08T13:48:25.300118
+  RF Label  : brute_force  (conf: 30.00%)
+  LSTM Label: command_injection  (conf: 40.25%)
+  Sensor    : temp=0.0C  V=0.868  mA=-0.2  mW=0.0
+  Cowrie    : logins=0  failed=0  cmds=0  IPs=0
+=======================================================
+
+--- Cycle 69 ---
+[cowrie_parser] Parsed 99 events from /home/cpu1029/iot-honeypot-ml/logs/cowrie_all.json
+
+=======================================================
+  Timestamp : 2026-02-08T13:48:30.632682
+  RF Label  : brute_force  (conf: 30.00%)
+  LSTM Label: command_injection  (conf: 40.25%)
+  Sensor    : temp=0.0C  V=0.872  mA=-0.3  mW=0.0
+  Cowrie    : logins=0  failed=0  cmds=0  IPs=0
+=======================================================
+
+--- Cycle 70 ---
+[cowrie_parser] Parsed 99 events from /home/cpu1029/iot-honeypot-ml/logs/cowrie_all.json
+
+=======================================================
+  Timestamp : 2026-02-08T13:48:35.880462
+  RF Label  : brute_force  (conf: 30.00%)
+  LSTM Label: command_injection  (conf: 40.25%)
+  Sensor    : temp=0.0C  V=0.872  mA=0.0  mW=0.0
+  Cowrie    : logins=0  failed=0  cmds=0  IPs=0
+=======================================================
+
+--- Cycle 71 ---
+[cowrie_parser] Parsed 99 events from /home/cpu1029/iot-honeypot-ml/logs/cowrie_all.json
+
+=======================================================
+  Timestamp : 2026-02-08T13:48:41.128194
+  RF Label  : brute_force  (conf: 30.00%)
+  LSTM Label: command_injection  (conf: 40.25%)
+  Sensor    : temp=0.0C  V=0.868  mA=-0.4  mW=0.0
+  Cowrie    : logins=0  failed=0  cmds=0  IPs=0
+=======================================================
+
+--- Cycle 72 ---
+[cowrie_parser] Parsed 99 events from /home/cpu1029/iot-honeypot-ml/logs/cowrie_all.json
+
+=======================================================
+  Timestamp : 2026-02-08T13:48:46.372271
+  RF Label  : brute_force  (conf: 30.00%)
+  LSTM Label: command_injection  (conf: 40.25%)
+  Sensor    : temp=0.0C  V=0.868  mA=-0.3  mW=0.0
+  Cowrie    : logins=0  failed=0  cmds=0  IPs=0
+=======================================================
+
+--- Cycle 73 ---
+[cowrie_parser] Parsed 99 events from /home/cpu1029/iot-honeypot-ml/logs/cowrie_all.json
+
+=======================================================
+  Timestamp : 2026-02-08T13:48:51.620086
+  RF Label  : brute_force  (conf: 30.00%)
+  LSTM Label: command_injection  (conf: 40.25%)
+  Sensor    : temp=0.0C  V=0.868  mA=0.0  mW=0.0
+  Cowrie    : logins=0  failed=0  cmds=0  IPs=0
+=======================================================
+
+--- Cycle 74 ---
+[cowrie_parser] Parsed 99 events from /home/cpu1029/iot-honeypot-ml/logs/cowrie_all.json
+
+=======================================================
+  Timestamp : 2026-02-08T13:48:56.864199
+  RF Label  : brute_force  (conf: 30.00%)
+  LSTM Label: command_injection  (conf: 40.25%)
+  Sensor    : temp=0.0C  V=0.868  mA=-0.3  mW=0.0
+  Cowrie    : logins=0  failed=0  cmds=0  IPs=0
+=======================================================
+
+--- Cycle 75 ---
+[cowrie_parser] Parsed 99 events from /home/cpu1029/iot-honeypot-ml/logs/cowrie_all.json
+
+=======================================================
+  Timestamp : 2026-02-08T13:49:02.112501
+  RF Label  : brute_force  (conf: 30.00%)
+  LSTM Label: command_injection  (conf: 40.25%)
+  Sensor    : temp=0.0C  V=0.864  mA=0.0  mW=0.0
+  Cowrie    : logins=0  failed=0  cmds=0  IPs=0
+=======================================================
+
+--- Cycle 76 ---
+[cowrie_parser] Parsed 99 events from /home/cpu1029/iot-honeypot-ml/logs/cowrie_all.json
+
+=======================================================
+  Timestamp : 2026-02-08T13:49:07.356498
+  RF Label  : brute_force  (conf: 30.00%)
+  LSTM Label: command_injection  (conf: 40.25%)
+  Sensor    : temp=0.0C  V=0.868  mA=-0.4  mW=0.0
+  Cowrie    : logins=0  failed=0  cmds=0  IPs=0
+=======================================================
+
+--- Cycle 77 ---
+[cowrie_parser] Parsed 99 events from /home/cpu1029/iot-honeypot-ml/logs/cowrie_all.json
+
+=======================================================
+  Timestamp : 2026-02-08T13:49:12.604391
+  RF Label  : brute_force  (conf: 30.00%)
+  LSTM Label: command_injection  (conf: 40.25%)
+  Sensor    : temp=0.0C  V=0.868  mA=0.0  mW=0.0
+  Cowrie    : logins=0  failed=0  cmds=0  IPs=0
+=======================================================
+
+--- Cycle 78 ---
+[cowrie_parser] Parsed 99 events from /home/cpu1029/iot-honeypot-ml/logs/cowrie_all.json
+
+=======================================================
+  Timestamp : 2026-02-08T13:49:17.908527
+  RF Label  : brute_force  (conf: 30.00%)
+  LSTM Label: command_injection  (conf: 40.25%)
+  Sensor    : temp=0.0C  V=0.868  mA=0.0  mW=0.0
+  Cowrie    : logins=0  failed=0  cmds=0  IPs=0
+=======================================================
+
+--- Cycle 79 ---
+[cowrie_parser] Parsed 99 events from /home/cpu1029/iot-honeypot-ml/logs/cowrie_all.json
+
+=======================================================
+  Timestamp : 2026-02-08T13:49:23.183812
+  RF Label  : brute_force  (conf: 30.00%)
+  LSTM Label: command_injection  (conf: 40.25%)
+  Sensor    : temp=0.0C  V=0.872  mA=-0.3  mW=0.0
+  Cowrie    : logins=0  failed=0  cmds=0  IPs=0
+=======================================================
+
+--- Cycle 80 ---
+[cowrie_parser] Parsed 99 events from /home/cpu1029/iot-honeypot-ml/logs/cowrie_all.json
+
+=======================================================
+  Timestamp : 2026-02-08T13:49:28.432422
+  RF Label  : brute_force  (conf: 30.00%)
+  LSTM Label: command_injection  (conf: 40.25%)
+  Sensor    : temp=0.0C  V=0.872  mA=-0.2  mW=0.0
+  Cowrie    : logins=0  failed=0  cmds=0  IPs=0
+=======================================================
+
+--- Cycle 81 ---
+[cowrie_parser] Parsed 99 events from /home/cpu1029/iot-honeypot-ml/logs/cowrie_all.json
+
+=======================================================
+  Timestamp : 2026-02-08T13:49:33.676641
+  RF Label  : brute_force  (conf: 30.00%)
+  LSTM Label: command_injection  (conf: 40.25%)
+  Sensor    : temp=0.0C  V=0.868  mA=0.0  mW=0.0
+  Cowrie    : logins=0  failed=0  cmds=0  IPs=0
+=======================================================
+
+--- Cycle 82 ---
+[cowrie_parser] Parsed 99 events from /home/cpu1029/iot-honeypot-ml/logs/cowrie_all.json
+
+=======================================================
+  Timestamp : 2026-02-08T13:49:38.924193
+  RF Label  : brute_force  (conf: 30.00%)
+  LSTM Label: command_injection  (conf: 40.25%)
+  Sensor    : temp=0.0C  V=0.868  mA=-0.2  mW=0.0
+  Cowrie    : logins=0  failed=0  cmds=0  IPs=0
+=======================================================
+
+--- Cycle 83 ---
+[cowrie_parser] Parsed 99 events from /home/cpu1029/iot-honeypot-ml/logs/cowrie_all.json
+
+=======================================================
+  Timestamp : 2026-02-08T13:49:44.168236
+  RF Label  : brute_force  (conf: 30.00%)
+  LSTM Label: command_injection  (conf: 40.25%)
+  Sensor    : temp=0.0C  V=0.872  mA=0.0  mW=0.0
+  Cowrie    : logins=0  failed=0  cmds=0  IPs=0
+=======================================================
+
+--- Cycle 84 ---
+[cowrie_parser] Parsed 99 events from /home/cpu1029/iot-honeypot-ml/logs/cowrie_all.json
+
+=======================================================
+  Timestamp : 2026-02-08T13:49:49.416112
+  RF Label  : brute_force  (conf: 30.00%)
+  LSTM Label: command_injection  (conf: 40.25%)
+  Sensor    : temp=0.0C  V=0.868  mA=-0.2  mW=0.0
+  Cowrie    : logins=0  failed=0  cmds=0  IPs=0
+=======================================================
+
+--- Cycle 85 ---
+[cowrie_parser] Parsed 99 events from /home/cpu1029/iot-honeypot-ml/logs/cowrie_all.json
+
+=======================================================
+  Timestamp : 2026-02-08T13:49:54.660262
+  RF Label  : brute_force  (conf: 30.00%)
+  LSTM Label: command_injection  (conf: 40.25%)
+  Sensor    : temp=0.0C  V=0.868  mA=-0.4  mW=0.0
+  Cowrie    : logins=0  failed=0  cmds=0  IPs=0
+=======================================================
+
+--- Cycle 86 ---
+[cowrie_parser] Parsed 99 events from /home/cpu1029/iot-honeypot-ml/logs/cowrie_all.json
+
+=======================================================
+  Timestamp : 2026-02-08T13:49:59.908209
+  RF Label  : brute_force  (conf: 30.00%)
+  LSTM Label: command_injection  (conf: 40.25%)
+  Sensor    : temp=0.0C  V=0.868  mA=-0.2  mW=0.0
+  Cowrie    : logins=0  failed=0  cmds=0  IPs=0
+=======================================================
+
+--- Cycle 87 ---
+[cowrie_parser] Parsed 99 events from /home/cpu1029/iot-honeypot-ml/logs/cowrie_all.json
+
+=======================================================
+  Timestamp : 2026-02-08T13:50:05.201023
+  RF Label  : brute_force  (conf: 30.00%)
+  LSTM Label: command_injection  (conf: 40.25%)
+  Sensor    : temp=0.0C  V=0.872  mA=-0.1  mW=0.0
+  Cowrie    : logins=0  failed=0  cmds=0  IPs=0
+=======================================================
+
+--- Cycle 88 ---
+[cowrie_parser] Parsed 99 events from /home/cpu1029/iot-honeypot-ml/logs/cowrie_all.json
+
+=======================================================
+  Timestamp : 2026-02-08T13:50:10.452357
+  RF Label  : brute_force  (conf: 30.00%)
+  LSTM Label: command_injection  (conf: 40.25%)
+  Sensor    : temp=0.0C  V=0.872  mA=-0.1  mW=0.0
+  Cowrie    : logins=0  failed=0  cmds=0  IPs=0
+=======================================================
+
+--- Cycle 89 ---
+[cowrie_parser] Parsed 99 events from /home/cpu1029/iot-honeypot-ml/logs/cowrie_all.json
+
+=======================================================
+  Timestamp : 2026-02-08T13:50:15.696311
+  RF Label  : brute_force  (conf: 30.00%)
+  LSTM Label: command_injection  (conf: 40.25%)
+  Sensor    : temp=0.0C  V=0.868  mA=-0.2  mW=0.0
+  Cowrie    : logins=0  failed=0  cmds=0  IPs=0
+=======================================================
+
+--- Cycle 90 ---
+[cowrie_parser] Parsed 99 events from /home/cpu1029/iot-honeypot-ml/logs/cowrie_all.json
+
+=======================================================
+  Timestamp : 2026-02-08T13:50:20.942387
+  RF Label  : brute_force  (conf: 30.00%)
+  LSTM Label: command_injection  (conf: 40.25%)
+  Sensor    : temp=0.0C  V=0.868  mA=-0.1  mW=0.0
+  Cowrie    : logins=0  failed=0  cmds=0  IPs=0
+=======================================================
+
+--- Cycle 91 ---
+[cowrie_parser] Parsed 99 events from /home/cpu1029/iot-honeypot-ml/logs/cowrie_all.json
+
+=======================================================
+  Timestamp : 2026-02-08T13:50:26.188246
+  RF Label  : brute_force  (conf: 30.00%)
+  LSTM Label: command_injection  (conf: 40.25%)
+  Sensor    : temp=0.0C  V=0.872  mA=-0.3  mW=0.0
+  Cowrie    : logins=0  failed=0  cmds=0  IPs=0

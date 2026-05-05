@@ -1,0 +1,996 @@
+{
+  "cowrie_only": {
+    "name": "Cowrie + Temporal + Derived (no sensor)",
+    "n_features": 38,
+    "xgb_accuracy": 93.6,
+    "rf_accuracy": 89.6,
+    "xgb_f1_macro": 0.9387,
+    "rf_f1_macro": 0.9024,
+    "xgb_cv_f1_mean": 0.9425,
+    "xgb_cv_f1_std": 0.0071,
+    "xgb_precision_macro": 0.9381,
+    "xgb_recall_macro": 0.9396,
+    "xgb_latency_ms": 2.794,
+    "rf_latency_ms": 35.861,
+    "conf_70_coverage": 93.0,
+    "conf_70_accuracy": 96.7,
+    "per_class": {
+      "benign": {
+        "precision": 0.956989247311828,
+        "recall": 0.9368421052631579,
+        "f1": 0.9468085106382979,
+        "support": 190
+      },
+      "brute_force": {
+        "precision": 0.9156626506024096,
+        "recall": 0.9620253164556962,
+        "f1": 0.9382716049382716,
+        "support": 158
+      },
+      "command_injection": {
+        "precision": 0.9375,
+        "recall": 0.9090909090909091,
+        "f1": 0.9230769230769231,
+        "support": 198
+      },
+      "malware_download": {
+        "precision": 0.9148936170212766,
+        "recall": 0.9247311827956989,
+        "f1": 0.9197860962566845,
+        "support": 186
+      },
+      "port_scan": {
+        "precision": 0.9655172413793104,
+        "recall": 0.9655172413793104,
+        "f1": 0.9655172413793104,
+        "support": 116
+      }
+    },
+    "confusion_matrix": [
+      [
+        178,
+        5,
+        1,
+        2,
+        4
+      ],
+      [
+        1,
+        152,
+        3,
+        2,
+        0
+      ],
+      [
+        2,
+        5,
+        180,
+        11,
+        0
+      ],
+      [
+        2,
+        4,
+        8,
+        172,
+        0
+      ],
+      [
+        3,
+        0,
+        0,
+        1,
+        112
+      ]
+    ]
+  },
+  "sensor_only": {
+    "name": "Sensor + Temporal only",
+    "n_features": 6,
+    "xgb_accuracy": 67.7,
+    "rf_accuracy": 68.3,
+    "xgb_f1_macro": 0.6866,
+    "rf_f1_macro": 0.6907,
+    "xgb_cv_f1_mean": 0.6929,
+    "xgb_cv_f1_std": 0.0141,
+    "xgb_precision_macro": 0.6857,
+    "xgb_recall_macro": 0.6907,
+    "xgb_latency_ms": 5.132,
+    "rf_latency_ms": 35.499,
+    "conf_70_coverage": 67.6,
+    "conf_70_accuracy": 78.7,
+    "per_class": {
+      "benign": {
+        "precision": 0.7740112994350282,
+        "recall": 0.7210526315789474,
+        "f1": 0.7465940054495913,
+        "support": 190
+      },
+      "brute_force": {
+        "precision": 0.6474358974358975,
+        "recall": 0.6392405063291139,
+        "f1": 0.643312101910828,
+        "support": 158
+      },
+      "command_injection": {
+        "precision": 0.6026785714285714,
+        "recall": 0.6818181818181818,
+        "f1": 0.6398104265402843,
+        "support": 198
+      },
+      "malware_download": {
+        "precision": 0.6073619631901841,
+        "recall": 0.532258064516129,
+        "f1": 0.5673352435530086,
+        "support": 186
+      },
+      "port_scan": {
+        "precision": 0.796875,
+        "recall": 0.8793103448275862,
+        "f1": 0.8360655737704918,
+        "support": 116
+      }
+    },
+    "confusion_matrix": [
+      [
+        137,
+        12,
+        18,
+        13,
+        10
+      ],
+      [
+        7,
+        101,
+        25,
+        21,
+        4
+      ],
+      [
+        11,
+        21,
+        135,
+        24,
+        7
+      ],
+      [
+        19,
+        19,
+        44,
+        99,
+        5
+      ],
+      [
+        3,
+        3,
+        2,
+        6,
+        102
+      ]
+    ]
+  },
+  "full": {
+    "name": "Full (Cowrie + Sensor + Temporal + Derived)",
+    "n_features": 42,
+    "xgb_accuracy": 94.1,
+    "rf_accuracy": 90.3,
+    "xgb_f1_macro": 0.9439,
+    "rf_f1_macro": 0.9101,
+    "xgb_cv_f1_mean": 0.9495,
+    "xgb_cv_f1_std": 0.01,
+    "xgb_precision_macro": 0.9438,
+    "xgb_recall_macro": 0.9444,
+    "xgb_latency_ms": 2.688,
+    "rf_latency_ms": 33.068,
+    "conf_70_coverage": 92.0,
+    "conf_70_accuracy": 97.4,
+    "per_class": {
+      "benign": {
+        "precision": 0.9631578947368421,
+        "recall": 0.9631578947368421,
+        "f1": 0.9631578947368421,
+        "support": 190
+      },
+      "brute_force": {
+        "precision": 0.8975903614457831,
+        "recall": 0.9430379746835443,
+        "f1": 0.9197530864197531,
+        "support": 158
+      },
+      "command_injection": {
+        "precision": 0.9384615384615385,
+        "recall": 0.9242424242424242,
+        "f1": 0.9312977099236641,
+        "support": 198
+      },
+      "malware_download": {
+        "precision": 0.9285714285714286,
+        "recall": 0.9086021505376344,
+        "f1": 0.9184782608695652,
+        "support": 186
+      },
+      "port_scan": {
+        "precision": 0.991304347826087,
+        "recall": 0.9827586206896551,
+        "f1": 0.987012987012987,
+        "support": 116
+      }
+    },
+    "confusion_matrix": [
+      [
+        183,
+        5,
+        1,
+        0,
+        1
+      ],
+      [
+        2,
+        149,
+        3,
+        4,
+        0
+      ],
+      [
+        2,
+        5,
+        183,
+        8,
+        0
+      ],
+      [
+        2,
+        7,
+        8,
+        169,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        1,
+        114
+      ]
+    ]
+  },
+  "no_windows": {
+    "name": "Base + Ratios (no windows)",
+    "n_features": 21,
+    "xgb_accuracy": 75.0,
+    "rf_accuracy": 70.9,
+    "xgb_f1_macro": 0.7662,
+    "rf_f1_macro": 0.727,
+    "xgb_cv_f1_mean": 0.7707,
+    "xgb_cv_f1_std": 0.0098,
+    "xgb_precision_macro": 0.7682,
+    "xgb_recall_macro": 0.7648,
+    "xgb_latency_ms": 4.47,
+    "rf_latency_ms": 36.932,
+    "conf_70_coverage": 76.5,
+    "conf_70_accuracy": 85.7,
+    "per_class": {
+      "benign": {
+        "precision": 0.764102564102564,
+        "recall": 0.7842105263157895,
+        "f1": 0.7740259740259741,
+        "support": 190
+      },
+      "brute_force": {
+        "precision": 0.7358490566037735,
+        "recall": 0.740506329113924,
+        "f1": 0.7381703470031545,
+        "support": 158
+      },
+      "command_injection": {
+        "precision": 0.6923076923076923,
+        "recall": 0.7272727272727273,
+        "f1": 0.7093596059113301,
+        "support": 198
+      },
+      "malware_download": {
+        "precision": 0.6666666666666666,
+        "recall": 0.6236559139784946,
+        "f1": 0.6444444444444445,
+        "support": 186
+      },
+      "port_scan": {
+        "precision": 0.9821428571428571,
+        "recall": 0.9482758620689655,
+        "f1": 0.9649122807017544,
+        "support": 116
+      }
+    },
+    "confusion_matrix": [
+      [
+        149,
+        12,
+        15,
+        13,
+        1
+      ],
+      [
+        9,
+        117,
+        15,
+        17,
+        0
+      ],
+      [
+        14,
+        15,
+        144,
+        24,
+        1
+      ],
+      [
+        23,
+        14,
+        33,
+        116,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        4,
+        110
+      ]
+    ]
+  },
+  "win30_only": {
+    "name": "Base + Ratios + 30s window",
+    "n_features": 28,
+    "xgb_accuracy": 89.3,
+    "rf_accuracy": 85.6,
+    "xgb_f1_macro": 0.8989,
+    "rf_f1_macro": 0.8647,
+    "xgb_cv_f1_mean": 0.9062,
+    "xgb_cv_f1_std": 0.0076,
+    "xgb_precision_macro": 0.8992,
+    "xgb_recall_macro": 0.8987,
+    "xgb_latency_ms": 3.465,
+    "rf_latency_ms": 33.842,
+    "conf_70_coverage": 89.5,
+    "conf_70_accuracy": 93.8,
+    "per_class": {
+      "benign": {
+        "precision": 0.9267015706806283,
+        "recall": 0.9315789473684211,
+        "f1": 0.9291338582677166,
+        "support": 190
+      },
+      "brute_force": {
+        "precision": 0.8950617283950617,
+        "recall": 0.9177215189873418,
+        "f1": 0.90625,
+        "support": 158
+      },
+      "command_injection": {
+        "precision": 0.8652849740932642,
+        "recall": 0.8434343434343434,
+        "f1": 0.8542199488491049,
+        "support": 198
+      },
+      "malware_download": {
+        "precision": 0.8351063829787234,
+        "recall": 0.8440860215053764,
+        "f1": 0.839572192513369,
+        "support": 186
+      },
+      "port_scan": {
+        "precision": 0.9736842105263158,
+        "recall": 0.9568965517241379,
+        "f1": 0.9652173913043478,
+        "support": 116
+      }
+    },
+    "confusion_matrix": [
+      [
+        177,
+        4,
+        4,
+        4,
+        1
+      ],
+      [
+        1,
+        145,
+        9,
+        3,
+        0
+      ],
+      [
+        3,
+        5,
+        167,
+        22,
+        1
+      ],
+      [
+        8,
+        8,
+        12,
+        157,
+        1
+      ],
+      [
+        2,
+        0,
+        1,
+        2,
+        111
+      ]
+    ]
+  },
+  "win_all": {
+    "name": "Base + Ratios + 15s+30s+60s windows",
+    "n_features": 42,
+    "xgb_accuracy": 94.1,
+    "rf_accuracy": 90.3,
+    "xgb_f1_macro": 0.9439,
+    "rf_f1_macro": 0.9101,
+    "xgb_cv_f1_mean": 0.9495,
+    "xgb_cv_f1_std": 0.01,
+    "xgb_precision_macro": 0.9438,
+    "xgb_recall_macro": 0.9444,
+    "xgb_latency_ms": 3.846,
+    "rf_latency_ms": 34.804,
+    "conf_70_coverage": 92.0,
+    "conf_70_accuracy": 97.4,
+    "per_class": {
+      "benign": {
+        "precision": 0.9631578947368421,
+        "recall": 0.9631578947368421,
+        "f1": 0.9631578947368421,
+        "support": 190
+      },
+      "brute_force": {
+        "precision": 0.8975903614457831,
+        "recall": 0.9430379746835443,
+        "f1": 0.9197530864197531,
+        "support": 158
+      },
+      "command_injection": {
+        "precision": 0.9384615384615385,
+        "recall": 0.9242424242424242,
+        "f1": 0.9312977099236641,
+        "support": 198
+      },
+      "malware_download": {
+        "precision": 0.9285714285714286,
+        "recall": 0.9086021505376344,
+        "f1": 0.9184782608695652,
+        "support": 186
+      },
+      "port_scan": {
+        "precision": 0.991304347826087,
+        "recall": 0.9827586206896551,
+        "f1": 0.987012987012987,
+        "support": 116
+      }
+    },
+    "confusion_matrix": [
+      [
+        183,
+        5,
+        1,
+        0,
+        1
+      ],
+      [
+        2,
+        149,
+        3,
+        4,
+        0
+      ],
+      [
+        2,
+        5,
+        183,
+        8,
+        0
+      ],
+      [
+        2,
+        7,
+        8,
+        169,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        1,
+        114
+      ]
+    ]
+  },
+  "base_only": {
+    "name": "Base features only (14F)",
+    "n_features": 14,
+    "xgb_accuracy": 76.1,
+    "rf_accuracy": 71.6,
+    "xgb_f1_macro": 0.7752,
+    "rf_f1_macro": 0.7334,
+    "xgb_cv_f1_mean": 0.7697,
+    "xgb_cv_f1_std": 0.0074,
+    "xgb_precision_macro": 0.7766,
+    "xgb_recall_macro": 0.7742,
+    "xgb_latency_ms": 4.477,
+    "rf_latency_ms": 38.05,
+    "conf_70_coverage": 76.8,
+    "conf_70_accuracy": 86.3,
+    "per_class": {
+      "benign": {
+        "precision": 0.7806122448979592,
+        "recall": 0.8052631578947368,
+        "f1": 0.7927461139896373,
+        "support": 190
+      },
+      "brute_force": {
+        "precision": 0.740506329113924,
+        "recall": 0.740506329113924,
+        "f1": 0.740506329113924,
+        "support": 158
+      },
+      "command_injection": {
+        "precision": 0.7121951219512195,
+        "recall": 0.7373737373737373,
+        "f1": 0.7245657568238213,
+        "support": 198
+      },
+      "malware_download": {
+        "precision": 0.6761363636363636,
+        "recall": 0.6397849462365591,
+        "f1": 0.6574585635359116,
+        "support": 186
+      },
+      "port_scan": {
+        "precision": 0.9734513274336283,
+        "recall": 0.9482758620689655,
+        "f1": 0.9606986899563319,
+        "support": 116
+      }
+    },
+    "confusion_matrix": [
+      [
+        153,
+        10,
+        14,
+        12,
+        1
+      ],
+      [
+        8,
+        117,
+        16,
+        16,
+        1
+      ],
+      [
+        13,
+        14,
+        146,
+        25,
+        0
+      ],
+      [
+        22,
+        16,
+        28,
+        119,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        4,
+        110
+      ]
+    ]
+  },
+  "base_ratios": {
+    "name": "Base + Ratio features (21F)",
+    "n_features": 21,
+    "xgb_accuracy": 75.0,
+    "rf_accuracy": 70.9,
+    "xgb_f1_macro": 0.7662,
+    "rf_f1_macro": 0.727,
+    "xgb_cv_f1_mean": 0.7707,
+    "xgb_cv_f1_std": 0.0098,
+    "xgb_precision_macro": 0.7682,
+    "xgb_recall_macro": 0.7648,
+    "xgb_latency_ms": 4.423,
+    "rf_latency_ms": 37.158,
+    "conf_70_coverage": 76.5,
+    "conf_70_accuracy": 85.7,
+    "per_class": {
+      "benign": {
+        "precision": 0.764102564102564,
+        "recall": 0.7842105263157895,
+        "f1": 0.7740259740259741,
+        "support": 190
+      },
+      "brute_force": {
+        "precision": 0.7358490566037735,
+        "recall": 0.740506329113924,
+        "f1": 0.7381703470031545,
+        "support": 158
+      },
+      "command_injection": {
+        "precision": 0.6923076923076923,
+        "recall": 0.7272727272727273,
+        "f1": 0.7093596059113301,
+        "support": 198
+      },
+      "malware_download": {
+        "precision": 0.6666666666666666,
+        "recall": 0.6236559139784946,
+        "f1": 0.6444444444444445,
+        "support": 186
+      },
+      "port_scan": {
+        "precision": 0.9821428571428571,
+        "recall": 0.9482758620689655,
+        "f1": 0.9649122807017544,
+        "support": 116
+      }
+    },
+    "confusion_matrix": [
+      [
+        149,
+        12,
+        15,
+        13,
+        1
+      ],
+      [
+        9,
+        117,
+        15,
+        17,
+        0
+      ],
+      [
+        14,
+        15,
+        144,
+        24,
+        1
+      ],
+      [
+        23,
+        14,
+        33,
+        116,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        4,
+        110
+      ]
+    ]
+  },
+  "base_ratios_windows": {
+    "name": "Base + Ratios + Windows (42F)",
+    "n_features": 42,
+    "xgb_accuracy": 94.1,
+    "rf_accuracy": 90.3,
+    "xgb_f1_macro": 0.9439,
+    "rf_f1_macro": 0.9101,
+    "xgb_cv_f1_mean": 0.9495,
+    "xgb_cv_f1_std": 0.01,
+    "xgb_precision_macro": 0.9438,
+    "xgb_recall_macro": 0.9444,
+    "xgb_latency_ms": 2.722,
+    "rf_latency_ms": 33.265,
+    "conf_70_coverage": 92.0,
+    "conf_70_accuracy": 97.4,
+    "per_class": {
+      "benign": {
+        "precision": 0.9631578947368421,
+        "recall": 0.9631578947368421,
+        "f1": 0.9631578947368421,
+        "support": 190
+      },
+      "brute_force": {
+        "precision": 0.8975903614457831,
+        "recall": 0.9430379746835443,
+        "f1": 0.9197530864197531,
+        "support": 158
+      },
+      "command_injection": {
+        "precision": 0.9384615384615385,
+        "recall": 0.9242424242424242,
+        "f1": 0.9312977099236641,
+        "support": 198
+      },
+      "malware_download": {
+        "precision": 0.9285714285714286,
+        "recall": 0.9086021505376344,
+        "f1": 0.9184782608695652,
+        "support": 186
+      },
+      "port_scan": {
+        "precision": 0.991304347826087,
+        "recall": 0.9827586206896551,
+        "f1": 0.987012987012987,
+        "support": 116
+      }
+    },
+    "confusion_matrix": [
+      [
+        183,
+        5,
+        1,
+        0,
+        1
+      ],
+      [
+        2,
+        149,
+        3,
+        4,
+        0
+      ],
+      [
+        2,
+        5,
+        183,
+        8,
+        0
+      ],
+      [
+        2,
+        7,
+        8,
+        169,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        1,
+        114
+      ]
+    ]
+  },
+  "model_comparison": {
+    "Logistic Regression": {
+      "accuracy": 81.7,
+      "f1_macro": 0.8296,
+      "precision_macro": 0.8327,
+      "recall_macro": 0.8327,
+      "latency_ms": 0.064,
+      "train_time_s": 0.63
+    },
+    "Decision Tree": {
+      "accuracy": 85.8,
+      "f1_macro": 0.8662,
+      "precision_macro": 0.8657,
+      "recall_macro": 0.8671,
+      "latency_ms": 0.068,
+      "train_time_s": 0.05
+    },
+    "Random Forest": {
+      "accuracy": 90.3,
+      "f1_macro": 0.9101,
+      "precision_macro": 0.9108,
+      "recall_macro": 0.911,
+      "latency_ms": 34.45,
+      "train_time_s": 0.84
+    },
+    "Gradient Boosting": {
+      "accuracy": 93.8,
+      "f1_macro": 0.9404,
+      "precision_macro": 0.9407,
+      "recall_macro": 0.9401,
+      "latency_ms": 1.304,
+      "train_time_s": 23.73
+    },
+    "XGBoost": {
+      "accuracy": 94.1,
+      "f1_macro": 0.9439,
+      "precision_macro": 0.9438,
+      "recall_macro": 0.9444,
+      "latency_ms": 2.665,
+      "train_time_s": 3.77
+    }
+  },
+  "fpr_analysis": {
+    "benign_total": 190,
+    "false_alarms": 7,
+    "fpr_pct": 3.68
+  },
+  "confidence_thresholding": {
+    "0.3": {
+      "coverage_pct": 100.0,
+      "accuracy_pct": 94.1
+    },
+    "0.5": {
+      "coverage_pct": 98.6,
+      "accuracy_pct": 95.0
+    },
+    "0.6": {
+      "coverage_pct": 96.0,
+      "accuracy_pct": 96.1
+    },
+    "0.7": {
+      "coverage_pct": 92.0,
+      "accuracy_pct": 97.4
+    },
+    "0.8": {
+      "coverage_pct": 89.5,
+      "accuracy_pct": 98.0
+    },
+    "0.9": {
+      "coverage_pct": 85.4,
+      "accuracy_pct": 98.6
+    }
+  },
+  "lstm_final": {
+    "accuracy": 87.9,
+    "f1_macro": 0.8865,
+    "latency_ms": 0.017
+  },
+  "feature_importances": {
+    "unique_src_ips": 0.1592,
+    "unique_usernames": 0.1042,
+    "login_attempts": 0.1026,
+    "has_session": 0.0885,
+    "w_cmd_30s": 0.0583,
+    "w_login_15s": 0.032,
+    "session_duration_sec": 0.0315,
+    "login_cmd_ratio": 0.0293,
+    "w_cmd_15s": 0.0288,
+    "w_sess_15s": 0.0232,
+    "w_cmd_rate_30s": 0.0221,
+    "w_dur_30s": 0.021,
+    "w_dur_60s": 0.0184,
+    "w_dur_15s": 0.0178,
+    "long_session": 0.0174,
+    "unique_passwords": 0.0168,
+    "w_sess_30s": 0.0149,
+    "w_login_30s": 0.0139,
+    "commands_executed": 0.0131,
+    "w_cmd_rate_15s": 0.0131,
+    "temperature_C": 0.0124,
+    "src_port_mean": 0.0123,
+    "w_fail_ratio_30s": 0.0119,
+    "w_cmd_rate_60s": 0.0115,
+    "w_fail_ratio_15s": 0.0112,
+    "w_fail_30s": 0.0112,
+    "w_login_60s": 0.011,
+    "fail_ratio": 0.0092,
+    "w_cmd_60s": 0.009,
+    "cmds_per_sec": 0.0085,
+    "dur_x_cmds": 0.0081,
+    "w_fail_15s": 0.0076,
+    "w_sess_60s": 0.0071,
+    "w_fail_ratio_60s": 0.0064,
+    "failed_logins": 0.0062,
+    "is_night": 0.0057,
+    "w_fail_60s": 0.0057,
+    "hour_of_day": 0.0054,
+    "voltage_V": 0.0048,
+    "current_mA": 0.0043,
+    "power_mW": 0.0033,
+    "session_intensity": 0.0009
+  },
+  "dataset_info": {
+    "total_rows": 4240,
+    "class_distribution": {
+      "brute_force": 788,
+      "command_injection": 989,
+      "benign": 952,
+      "malware_download": 929,
+      "port_scan": 582
+    },
+    "n_features_base": 14,
+    "n_features_derived": 7,
+    "n_features_window": 21,
+    "n_features_total": 42,
+    "train_size": 3392,
+    "test_size": 848
+  },
+  "best_confusion_matrix": {
+    "matrix": [
+      [
+        183,
+        5,
+        1,
+        0,
+        1
+      ],
+      [
+        2,
+        149,
+        3,
+        4,
+        0
+      ],
+      [
+        2,
+        5,
+        183,
+        8,
+        0
+      ],
+      [
+        2,
+        7,
+        8,
+        169,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        1,
+        114
+      ]
+    ],
+    "labels": [
+      "benign",
+      "brute_force",
+      "command_injection",
+      "malware_download",
+      "port_scan"
+    ]
+  },
+  "best_classification_report": {
+    "benign": {
+      "precision": 0.9631578947368421,
+      "recall": 0.9631578947368421,
+      "f1-score": 0.9631578947368421,
+      "support": 190.0
+    },
+    "brute_force": {
+      "precision": 0.8975903614457831,
+      "recall": 0.9430379746835443,
+      "f1-score": 0.9197530864197531,
+      "support": 158.0
+    },
+    "command_injection": {
+      "precision": 0.9384615384615385,
+      "recall": 0.9242424242424242,
+      "f1-score": 0.9312977099236641,
+      "support": 198.0
+    },
+    "malware_download": {
+      "precision": 0.9285714285714286,
+      "recall": 0.9086021505376344,
+      "f1-score": 0.9184782608695652,
+      "support": 186.0
+    },
+    "port_scan": {
+      "precision": 0.991304347826087,
+      "recall": 0.9827586206896551,
+      "f1-score": 0.987012987012987,
+      "support": 116.0
+    },
+    "accuracy": 0.9410377358490566,
+    "macro avg": {
+      "precision": 0.9438171142083359,
+      "recall": 0.9443598129780201,
+      "f1-score": 0.9439399877925624,
+      "support": 848.0
+    },
+    "weighted avg": {
+      "precision": 0.9414389761626535,
+      "recall": 0.9410377358490566,
+      "f1-score": 0.9410948080594955,
+      "support": 848.0
+    }
+  }
+}

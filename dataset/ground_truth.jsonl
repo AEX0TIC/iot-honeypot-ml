@@ -1,0 +1,120 @@
+{"start_ts": "2026-02-12T19:55:38.446741", "end_ts": "2026-02-12T19:56:04.948435", "label": "brute_force", "sessions": 16, "details": "fast, 16 attempts"}
+{"start_ts": "2026-02-12T19:56:15.790720", "end_ts": "2026-02-12T19:57:33.745161", "label": "command_injection", "sessions": 7, "details": "7/9 sessions"}
+{"start_ts": "2026-02-12T19:57:44.889131", "end_ts": "2026-02-12T19:59:37.501965", "label": "malware_download", "sessions": 6, "details": "6/10 sessions"}
+{"start_ts": "2026-02-12T19:59:46.724390", "end_ts": "2026-02-12T20:00:02.547237", "label": "port_scan", "sessions": 24, "details": "slow, 24/24 probes"}
+{"start_ts": "2026-02-12T20:00:12.846325", "end_ts": "2026-02-12T20:00:40.938531", "label": "benign", "sessions": 6, "details": "6/12 sessions"}
+{"start_ts": "2026-02-12T20:01:55.609658", "end_ts": "2026-02-12T20:04:42.311718", "label": "malware_download", "sessions": 9, "details": "9/13 sessions"}
+{"start_ts": "2026-02-12T20:04:50.960709", "end_ts": "2026-02-12T20:05:09.880643", "label": "port_scan", "sessions": 28, "details": "slow, 28/28 probes"}
+{"start_ts": "2026-02-12T20:05:18.887372", "end_ts": "2026-02-12T20:06:00.277321", "label": "benign", "sessions": 4, "details": "4/19 sessions"}
+{"start_ts": "2026-02-12T20:06:11.062809", "end_ts": "2026-02-12T20:07:17.638292", "label": "command_injection", "sessions": 4, "details": "4/9 sessions"}
+{"start_ts": "2026-02-12T20:07:23.287490", "end_ts": "2026-02-12T20:08:08.815556", "label": "brute_force", "sessions": 25, "details": "spray, 25 attempts"}
+{"start_ts": "2026-02-12T20:09:21.817591", "end_ts": "2026-02-12T20:11:09.456825", "label": "malware_download", "sessions": 3, "details": "3/8 sessions"}
+{"start_ts": "2026-02-12T20:11:18.323799", "end_ts": "2026-02-12T20:12:05.005920", "label": "benign", "sessions": 8, "details": "8/19 sessions"}
+{"start_ts": "2026-02-12T20:12:15.346677", "end_ts": "2026-02-12T20:12:17.802990", "label": "port_scan", "sessions": 27, "details": "fast, 27/27 probes"}
+{"start_ts": "2026-02-12T20:12:28.581725", "end_ts": "2026-02-12T20:14:26.517671", "label": "command_injection", "sessions": 12, "details": "12/16 sessions"}
+{"start_ts": "2026-02-12T20:14:32.048195", "end_ts": "2026-02-12T20:15:21.662124", "label": "brute_force", "sessions": 33, "details": "fast, 33 attempts"}
+{"start_ts": "2026-02-12T20:16:39.736813", "end_ts": "2026-02-12T20:17:16.657693", "label": "benign", "sessions": 11, "details": "11/17 sessions"}
+{"start_ts": "2026-02-12T20:17:24.701622", "end_ts": "2026-02-12T20:18:57.041435", "label": "command_injection", "sessions": 5, "details": "5/9 sessions"}
+{"start_ts": "2026-02-12T20:19:04.947153", "end_ts": "2026-02-12T20:21:21.981294", "label": "malware_download", "sessions": 6, "details": "6/10 sessions"}
+{"start_ts": "2026-02-12T20:21:32.838224", "end_ts": "2026-02-12T20:22:05.465598", "label": "brute_force", "sessions": 15, "details": "targeted, 15 attempts"}
+{"start_ts": "2026-02-12T20:22:13.211415", "end_ts": "2026-02-12T20:22:55.288908", "label": "port_scan", "sessions": 25, "details": "stealthy, 25/25 probes"}
+{"start_ts": "2026-02-12T20:24:08.524346", "end_ts": "2026-02-12T20:24:25.122384", "label": "port_scan", "sessions": 27, "details": "slow, 27/27 probes"}
+{"start_ts": "2026-02-12T20:24:30.253556", "end_ts": "2026-02-12T20:28:06.164574", "label": "malware_download", "sessions": 8, "details": "8/13 sessions"}
+{"start_ts": "2026-02-12T20:28:14.569602", "end_ts": "2026-02-12T20:29:13.595167", "label": "brute_force", "sessions": 37, "details": "fast, 37 attempts"}
+{"start_ts": "2026-02-12T20:29:23.880760", "end_ts": "2026-02-12T20:30:02.454698", "label": "benign", "sessions": 5, "details": "5/17 sessions"}
+{"start_ts": "2026-02-12T20:30:08.682661", "end_ts": "2026-02-12T20:31:51.585449", "label": "command_injection", "sessions": 5, "details": "5/11 sessions"}
+{"start_ts": "2026-02-12T20:33:06.361720", "end_ts": "2026-02-12T20:33:15.937739", "label": "port_scan", "sessions": 14, "details": "slow, 14/14 probes"}
+{"start_ts": "2026-02-12T20:33:22.983755", "end_ts": "2026-02-12T20:35:38.015308", "label": "malware_download", "sessions": 9, "details": "9/9 sessions"}
+{"start_ts": "2026-02-12T20:35:46.582389", "end_ts": "2026-02-12T20:36:29.707520", "label": "benign", "sessions": 6, "details": "6/20 sessions"}
+{"start_ts": "2026-02-12T20:36:40.290279", "end_ts": "2026-02-12T20:37:33.248283", "label": "brute_force", "sessions": 16, "details": "slow, 16 attempts"}
+{"start_ts": "2026-02-12T20:37:39.814292", "end_ts": "2026-02-12T20:40:31.044314", "label": "command_injection", "sessions": 12, "details": "12/18 sessions"}
+{"start_ts": "2026-02-12T20:41:48.981767", "end_ts": "2026-02-12T20:44:00.634618", "label": "malware_download", "sessions": 5, "details": "5/10 sessions"}
+{"start_ts": "2026-02-12T20:44:09.215217", "end_ts": "2026-02-12T20:44:10.499633", "label": "port_scan", "sessions": 14, "details": "fast, 14/14 probes"}
+{"start_ts": "2026-02-12T20:44:17.524521", "end_ts": "2026-02-12T20:45:40.485008", "label": "command_injection", "sessions": 7, "details": "7/13 sessions"}
+{"start_ts": "2026-02-12T20:45:49.460618", "end_ts": "2026-02-12T20:47:13.663786", "label": "brute_force", "sessions": 27, "details": "slow, 27 attempts"}
+{"start_ts": "2026-02-12T20:47:25.532508", "end_ts": "2026-02-12T20:48:10.631206", "label": "benign", "sessions": 11, "details": "11/17 sessions"}
+{"start_ts": "2026-02-12T20:49:24.089856", "end_ts": "2026-02-12T20:50:03.421811", "label": "benign", "sessions": 8, "details": "8/17 sessions"}
+{"start_ts": "2026-02-12T20:50:11.695574", "end_ts": "2026-02-12T20:50:32.111849", "label": "port_scan", "sessions": 29, "details": "slow, 29/29 probes"}
+{"start_ts": "2026-02-12T20:50:39.283981", "end_ts": "2026-02-12T20:52:19.149215", "label": "command_injection", "sessions": 4, "details": "4/9 sessions"}
+{"start_ts": "2026-02-12T20:52:31.098040", "end_ts": "2026-02-12T20:53:02.630684", "label": "brute_force", "sessions": 26, "details": "targeted, 26 attempts"}
+{"start_ts": "2026-02-12T20:53:11.846871", "end_ts": "2026-02-12T20:56:43.370356", "label": "malware_download", "sessions": 9, "details": "9/14 sessions"}
+{"start_ts": "2026-02-12T20:57:57.077301", "end_ts": "2026-02-12T20:58:24.038052", "label": "benign", "sessions": 7, "details": "7/12 sessions"}
+{"start_ts": "2026-02-12T20:58:29.498291", "end_ts": "2026-02-12T20:58:52.836021", "label": "port_scan", "sessions": 15, "details": "stealthy, 15/15 probes"}
+{"start_ts": "2026-02-12T20:58:59.533822", "end_ts": "2026-02-12T20:59:59.878386", "label": "brute_force", "sessions": 35, "details": "spray, 35 attempts"}
+{"start_ts": "2026-02-12T21:00:06.196274", "end_ts": "2026-02-12T21:02:28.681553", "label": "malware_download", "sessions": 8, "details": "8/8 sessions"}
+{"start_ts": "2026-02-12T21:02:40.498686", "end_ts": "2026-02-12T21:04:31.792436", "label": "command_injection", "sessions": 10, "details": "10/12 sessions"}
+{"start_ts": "2026-02-12T21:05:44.360586", "end_ts": "2026-02-12T21:05:45.256193", "label": "port_scan", "sessions": 10, "details": "fast, 10/10 probes"}
+{"start_ts": "2026-02-12T21:05:52.754732", "end_ts": "2026-02-12T21:08:01.409153", "label": "malware_download", "sessions": 4, "details": "4/12 sessions"}
+{"start_ts": "2026-02-12T21:08:07.102564", "end_ts": "2026-02-12T21:09:27.646897", "label": "brute_force", "sessions": 25, "details": "slow, 25 attempts"}
+{"start_ts": "2026-02-12T21:09:36.358650", "end_ts": "2026-02-12T21:10:58.791592", "label": "command_injection", "sessions": 7, "details": "7/9 sessions"}
+{"start_ts": "2026-02-12T21:11:04.419845", "end_ts": "2026-02-12T21:11:47.532713", "label": "benign", "sessions": 8, "details": "8/17 sessions"}
+{"start_ts": "2026-02-12T21:13:05.143960", "end_ts": "2026-02-12T21:14:41.409472", "label": "brute_force", "sessions": 33, "details": "slow, 33 attempts"}
+{"start_ts": "2026-02-12T21:14:51.868704", "end_ts": "2026-02-12T21:14:54.456152", "label": "port_scan", "sessions": 26, "details": "fast, 26/26 probes"}
+{"start_ts": "2026-02-12T21:15:04.859689", "end_ts": "2026-02-12T21:16:11.709191", "label": "command_injection", "sessions": 7, "details": "7/15 sessions"}
+{"start_ts": "2026-02-12T21:16:21.933237", "end_ts": "2026-02-12T21:18:19.190442", "label": "malware_download", "sessions": 5, "details": "5/10 sessions"}
+{"start_ts": "2026-02-12T21:18:28.667465", "end_ts": "2026-02-12T21:19:15.225233", "label": "benign", "sessions": 10, "details": "10/20 sessions"}
+{"start_ts": "2026-02-12T21:20:33.583073", "end_ts": "2026-02-12T21:20:34.901801", "label": "port_scan", "sessions": 14, "details": "fast, 14/14 probes"}
+{"start_ts": "2026-02-12T21:20:43.320428", "end_ts": "2026-02-12T21:22:35.315367", "label": "command_injection", "sessions": 11, "details": "11/16 sessions"}
+{"start_ts": "2026-02-12T21:22:44.359482", "end_ts": "2026-02-12T21:23:18.937592", "label": "benign", "sessions": 6, "details": "6/17 sessions"}
+{"start_ts": "2026-02-12T21:23:29.634290", "end_ts": "2026-02-12T21:25:19.472772", "label": "brute_force", "sessions": 37, "details": "slow, 37 attempts"}
+{"start_ts": "2026-02-12T21:25:31.164507", "end_ts": "2026-02-12T21:27:47.139370", "label": "malware_download", "sessions": 4, "details": "4/7 sessions"}
+{"start_ts": "2026-02-12T21:29:01.758351", "end_ts": "2026-02-12T21:30:36.517703", "label": "command_injection", "sessions": 7, "details": "7/12 sessions"}
+{"start_ts": "2026-02-12T21:30:44.017318", "end_ts": "2026-02-12T21:31:04.299327", "label": "benign", "sessions": 1, "details": "1/10 sessions"}
+{"start_ts": "2026-02-12T21:31:12.012844", "end_ts": "2026-02-12T21:34:04.199040", "label": "malware_download", "sessions": 5, "details": "5/12 sessions"}
+{"start_ts": "2026-02-12T21:34:15.134384", "end_ts": "2026-02-12T21:34:27.711354", "label": "port_scan", "sessions": 20, "details": "slow, 20/20 probes"}
+{"start_ts": "2026-02-12T21:34:36.539450", "end_ts": "2026-02-12T21:36:38.133751", "label": "brute_force", "sessions": 40, "details": "slow, 40 attempts"}
+{"start_ts": "2026-02-12T21:37:51.825407", "end_ts": "2026-02-12T21:41:01.751417", "label": "command_injection", "sessions": 11, "details": "11/18 sessions"}
+{"start_ts": "2026-02-12T21:41:09.476702", "end_ts": "2026-02-12T21:41:11.948691", "label": "port_scan", "sessions": 28, "details": "fast, 28/28 probes"}
+{"start_ts": "2026-02-12T21:41:18.741579", "end_ts": "2026-02-12T21:41:59.509662", "label": "benign", "sessions": 5, "details": "5/19 sessions"}
+{"start_ts": "2026-02-12T21:42:04.723502", "end_ts": "2026-02-12T21:42:37.576977", "label": "brute_force", "sessions": 20, "details": "fast, 20 attempts"}
+{"start_ts": "2026-02-12T21:42:45.062341", "end_ts": "2026-02-12T21:44:43.711164", "label": "malware_download", "sessions": 6, "details": "6/7 sessions"}
+{"start_ts": "2026-02-12T21:46:00.528743", "end_ts": "2026-02-12T21:46:20.830798", "label": "port_scan", "sessions": 29, "details": "slow, 29/29 probes"}
+{"start_ts": "2026-02-12T21:46:32.630086", "end_ts": "2026-02-12T21:48:32.730721", "label": "malware_download", "sessions": 4, "details": "4/10 sessions"}
+{"start_ts": "2026-02-12T21:48:39.909102", "end_ts": "2026-02-12T21:49:50.964487", "label": "command_injection", "sessions": 4, "details": "4/11 sessions"}
+{"start_ts": "2026-02-12T21:49:59.358487", "end_ts": "2026-02-12T21:50:28.254541", "label": "brute_force", "sessions": 17, "details": "spray, 17 attempts"}
+{"start_ts": "2026-02-12T21:50:38.497742", "end_ts": "2026-02-12T21:51:17.602282", "label": "benign", "sessions": 12, "details": "12/17 sessions"}
+{"start_ts": "2026-02-12T21:52:34.090773", "end_ts": "2026-02-12T21:53:12.186706", "label": "brute_force", "sessions": 23, "details": "fast, 23 attempts"}
+{"start_ts": "2026-02-12T21:53:20.455912", "end_ts": "2026-02-12T21:54:18.818709", "label": "malware_download", "sessions": 3, "details": "3/6 sessions"}
+{"start_ts": "2026-02-12T21:54:30.516141", "end_ts": "2026-02-12T21:55:04.336382", "label": "benign", "sessions": 9, "details": "9/15 sessions"}
+{"start_ts": "2026-02-12T21:55:10.100003", "end_ts": "2026-02-12T21:56:58.009677", "label": "command_injection", "sessions": 7, "details": "7/13 sessions"}
+{"start_ts": "2026-02-12T21:57:09.818902", "end_ts": "2026-02-12T21:57:12.053357", "label": "port_scan", "sessions": 23, "details": "fast, 23/23 probes"}
+{"start_ts": "2026-02-12T21:58:28.027415", "end_ts": "2026-02-12T22:00:11.678754", "label": "malware_download", "sessions": 4, "details": "4/10 sessions"}
+{"start_ts": "2026-02-12T22:00:21.919659", "end_ts": "2026-02-12T22:01:32.158598", "label": "command_injection", "sessions": 3, "details": "3/9 sessions"}
+{"start_ts": "2026-02-12T22:01:39.680395", "end_ts": "2026-02-12T22:01:42.089976", "label": "port_scan", "sessions": 27, "details": "fast, 27/27 probes"}
+{"start_ts": "2026-02-12T22:01:50.509278", "end_ts": "2026-02-12T22:02:17.430064", "label": "benign", "sessions": 4, "details": "4/12 sessions"}
+{"start_ts": "2026-02-12T22:02:27.153792", "end_ts": "2026-02-12T22:04:17.150262", "label": "brute_force", "sessions": 36, "details": "slow, 36 attempts"}
+{"start_ts": "2026-02-12T22:05:35.902755", "end_ts": "2026-02-12T22:08:42.085431", "label": "malware_download", "sessions": 7, "details": "7/10 sessions"}
+{"start_ts": "2026-02-12T22:08:49.171098", "end_ts": "2026-02-12T22:11:20.586873", "label": "command_injection", "sessions": 12, "details": "12/18 sessions"}
+{"start_ts": "2026-02-12T22:11:25.873220", "end_ts": "2026-02-12T22:12:26.977316", "label": "brute_force", "sessions": 39, "details": "fast, 39 attempts"}
+{"start_ts": "2026-02-12T22:12:37.737312", "end_ts": "2026-02-12T22:13:19.752121", "label": "benign", "sessions": 9, "details": "9/20 sessions"}
+{"start_ts": "2026-02-12T22:13:26.414965", "end_ts": "2026-02-12T22:13:28.348251", "label": "port_scan", "sessions": 20, "details": "fast, 20/20 probes"}
+{"start_ts": "2026-02-12T22:14:43.984180", "end_ts": "2026-02-12T22:15:39.926405", "label": "brute_force", "sessions": 35, "details": "fast, 35 attempts"}
+{"start_ts": "2026-02-12T22:15:47.823102", "end_ts": "2026-02-12T22:17:34.913687", "label": "command_injection", "sessions": 10, "details": "10/16 sessions"}
+{"start_ts": "2026-02-12T22:17:43.717970", "end_ts": "2026-02-12T22:18:18.287003", "label": "port_scan", "sessions": 20, "details": "stealthy, 20/20 probes"}
+{"start_ts": "2026-02-12T22:18:28.428242", "end_ts": "2026-02-12T22:18:59.309279", "label": "benign", "sessions": 7, "details": "7/14 sessions"}
+{"start_ts": "2026-02-12T22:19:05.208178", "end_ts": "2026-02-12T22:21:27.489532", "label": "malware_download", "sessions": 7, "details": "7/12 sessions"}
+{"start_ts": "2026-02-12T22:22:43.042089", "end_ts": "2026-02-12T22:23:20.352191", "label": "brute_force", "sessions": 21, "details": "spray, 21 attempts"}
+{"start_ts": "2026-02-12T22:23:26.848539", "end_ts": "2026-02-12T22:23:29.404466", "label": "port_scan", "sessions": 30, "details": "fast, 30/30 probes"}
+{"start_ts": "2026-02-12T22:23:35.932030", "end_ts": "2026-02-12T22:25:18.716899", "label": "command_injection", "sessions": 12, "details": "12/17 sessions"}
+{"start_ts": "2026-02-12T22:25:27.231876", "end_ts": "2026-02-12T22:28:17.323467", "label": "malware_download", "sessions": 6, "details": "6/13 sessions"}
+{"start_ts": "2026-02-12T22:28:27.596098", "end_ts": "2026-02-12T22:28:50.761383", "label": "benign", "sessions": 5, "details": "5/10 sessions"}
+{"start_ts": "2026-02-12T22:30:05.586405", "end_ts": "2026-02-12T22:30:54.547328", "label": "brute_force", "sessions": 29, "details": "spray, 29 attempts"}
+{"start_ts": "2026-02-12T22:31:05.297216", "end_ts": "2026-02-12T22:32:43.961810", "label": "command_injection", "sessions": 7, "details": "7/11 sessions"}
+{"start_ts": "2026-02-12T22:32:51.418001", "end_ts": "2026-02-12T22:33:31.183033", "label": "port_scan", "sessions": 27, "details": "stealthy, 27/27 probes"}
+{"start_ts": "2026-02-12T22:33:42.265108", "end_ts": "2026-02-12T22:34:11.345082", "label": "benign", "sessions": 3, "details": "3/12 sessions"}
+{"start_ts": "2026-02-12T22:34:16.984371", "end_ts": "2026-02-12T22:37:38.546264", "label": "malware_download", "sessions": 11, "details": "11/14 sessions"}
+{"start_ts": "2026-02-12T22:38:53.708529", "end_ts": "2026-02-12T22:40:41.943847", "label": "command_injection", "sessions": 6, "details": "6/16 sessions"}
+{"start_ts": "2026-02-12T22:40:52.827978", "end_ts": "2026-02-12T22:43:19.472291", "label": "malware_download", "sessions": 8, "details": "8/8 sessions"}
+{"start_ts": "2026-02-12T22:43:24.837368", "end_ts": "2026-02-12T22:43:55.592526", "label": "brute_force", "sessions": 15, "details": "targeted, 15 attempts"}
+{"start_ts": "2026-02-12T22:44:03.674221", "end_ts": "2026-02-12T22:44:19.891918", "label": "port_scan", "sessions": 22, "details": "slow, 22/22 probes"}
+{"start_ts": "2026-02-12T22:44:28.871994", "end_ts": "2026-02-12T22:44:56.039480", "label": "benign", "sessions": 4, "details": "4/13 sessions"}
+{"start_ts": "2026-02-12T22:46:11.295969", "end_ts": "2026-02-12T22:47:36.621250", "label": "command_injection", "sessions": 4, "details": "4/9 sessions"}
+{"start_ts": "2026-02-12T22:47:45.476892", "end_ts": "2026-02-12T22:49:35.477219", "label": "malware_download", "sessions": 4, "details": "4/7 sessions"}
+{"start_ts": "2026-02-12T22:49:41.576249", "end_ts": "2026-02-12T22:50:19.463289", "label": "brute_force", "sessions": 21, "details": "spray, 21 attempts"}
+{"start_ts": "2026-02-12T22:50:28.368836", "end_ts": "2026-02-12T22:51:07.183290", "label": "benign", "sessions": 8, "details": "8/19 sessions"}
+{"start_ts": "2026-02-12T22:51:15.612651", "end_ts": "2026-02-12T22:51:30.574981", "label": "port_scan", "sessions": 22, "details": "slow, 22/22 probes"}
+{"start_ts": "2026-02-12T22:52:46.654137", "end_ts": "2026-02-12T22:53:17.661817", "label": "benign", "sessions": 6, "details": "6/15 sessions"}
+{"start_ts": "2026-02-12T22:53:25.472769", "end_ts": "2026-02-12T22:53:27.154584", "label": "port_scan", "sessions": 18, "details": "fast, 18/18 probes"}
+{"start_ts": "2026-02-12T22:53:34.460543", "end_ts": "2026-02-12T22:55:37.029115", "label": "malware_download", "sessions": 6, "details": "6/11 sessions"}
+{"start_ts": "2026-02-12T22:55:43.606245", "end_ts": "2026-02-12T22:56:21.444786", "label": "brute_force", "sessions": 18, "details": "targeted, 18 attempts"}
+{"start_ts": "2026-02-12T22:56:26.676001", "end_ts": "2026-02-12T22:58:08.421216", "label": "command_injection", "sessions": 7, "details": "7/12 sessions"}
