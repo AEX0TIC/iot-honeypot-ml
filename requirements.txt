@@ -4,6 +4,8 @@ numpy>=1.23
 scikit-learn>=1.2
 tensorflow>=2.12
 joblib>=1.2
+xgboost>=1.7
+paramiko>=3.0           # attack_simulator.py
 
 # ── Deployment (Raspberry Pi) ──
 # tflite-runtime        # install on Pi only: pip install tflite-runtime
