@@ -40,40 +40,20 @@ DATASET_DIR = os.path.join(PROJECT_DIR, "dataset")
 os.makedirs(MODELS_DIR, exist_ok=True)
 
 sys.path.insert(0, PROJECT_DIR)
-from utils.feature_engineering import FEATURE_COLUMNS as _RAW_FEATURE_COLUMNS
+from utils.feature_engineering import (
+    BASE_FEATURE_COLUMNS,
+    DERIVED_FEATURES,
+    MODEL_FEATURE_COLUMNS as FEATURE_COLUMNS,
+    compute_derived_features,
+)
+
+NUM_FEATURES = len(FEATURE_COLUMNS)
 
 warnings.filterwarnings("ignore")
 np.random.seed(42)
 
 HONEYPOT_CSV = os.path.join(DATASET_DIR, "honeypot_dataset.csv")
 
-# Base features from CSV (drop dst_port — always 2222, zero importance)
-BASE_FEATURE_COLUMNS = [c for c in _RAW_FEATURE_COLUMNS if c != "dst_port"]
-
-# Derived features computed from base features to improve discrimination
-DERIVED_FEATURES = [
-    # ── Per-row ratios / indicators ──
-    "has_session",       # 1 if login_attempts > 0, else 0
-    "fail_ratio",        # failed_logins / login_attempts (0 if no logins)
-    "cmds_per_sec",      # commands / duration (0 if no duration)
-    "login_cmd_ratio",   # login_attempts / (1 + commands)
-    "session_intensity", # login_attempts * (1 + failed_logins)
-    "long_session",      # 1 if session_duration > 3s (malware signature)
-    "has_commands",      # 1 if commands_executed > 0
-    "dur_x_cmds",        # session_duration * commands (interaction term)
-    # ── 15-second lookback window ──
-    "w_sess_15s", "w_login_15s", "w_fail_15s", "w_cmd_15s",
-    "w_dur_15s", "w_fail_ratio_15s", "w_cmd_rate_15s",
-    # ── 30-second lookback window ──
-    "w_sess_30s", "w_login_30s", "w_fail_30s", "w_cmd_30s",
-    "w_dur_30s", "w_fail_ratio_30s", "w_cmd_rate_30s",
-    # ── 60-second lookback window ──
-    "w_sess_60s", "w_login_60s", "w_fail_60s", "w_cmd_60s",
-    "w_dur_60s", "w_fail_ratio_60s", "w_cmd_rate_60s",
-]
-
-FEATURE_COLUMNS = BASE_FEATURE_COLUMNS + DERIVED_FEATURES
-NUM_FEATURES = len(FEATURE_COLUMNS)
 
 # Integer features (should be perturbed as integers)
 INTEGER_FEATURES = {
@@ -90,108 +70,6 @@ WINDOW_FEATURES = [f for f in DERIVED_FEATURES if f.startswith("w_")]
 # ═══════════════════════════════════════════════
 # 1. Load Dataset
 # ═══════════════════════════════════════════════
-
-def compute_derived_features(df):
-    """
-    Compute derived features that improve attack discrimination.
-    These are computed from base CSV columns and don't require re-collection.
-
-    Features:
-      - Per-row ratios: fail_ratio, cmds_per_sec, login_cmd_ratio, etc.
-      - Binary indicators: has_session, has_commands, long_session
-      - Interaction: dur_x_cmds, session_intensity
-      - Multi-scale temporal windows (15s, 30s, 60s lookback):
-        sessions, logins, failed, commands, duration, fail_ratio, cmd_rate
-    """
-    eps = 1e-8  # avoid division by zero
-
-    # Binary: does this row represent a Cowrie session or just sensor reading?
-    df["has_session"] = (df["login_attempts"] > 0).astype(np.float32)
-
-    # Ratio: what fraction of login attempts failed? (brute_force ≈ 0.94)
-    df["fail_ratio"] = np.where(
-        df["login_attempts"] > 0,
-        df["failed_logins"] / (df["login_attempts"] + eps),
-        0.0
-    ).astype(np.float32)
-
-    # Rate: commands per second (cmd_injection = fast bursts, malware = longer)
-    df["cmds_per_sec"] = np.where(
-        df["session_duration_sec"] > 0,
-        df["commands_executed"] / (df["session_duration_sec"] + eps),
-        0.0
-    ).astype(np.float32)
-
-    # Ratio: logins vs commands (brute_force = high login, 0 cmds)
-    df["login_cmd_ratio"] = (
-        df["login_attempts"] / (1.0 + df["commands_executed"])
-    ).astype(np.float32)
-
-    # Interaction: captures brute-force intensity
-    df["session_intensity"] = (
-        df["login_attempts"] * (1.0 + df["failed_logins"])
-    ).astype(np.float32)
-
-    # Binary: long session indicator (malware_download typically > 3s)
-    df["long_session"] = (df["session_duration_sec"] > 3.0).astype(np.float32)
-
-    # Binary: has commands (distinguishes cmd_injection/malware from brute_force)
-    df["has_commands"] = (df["commands_executed"] > 0).astype(np.float32)
-
-    # Interaction: duration × commands (high for cmd_injection, low for brute_force)
-    df["dur_x_cmds"] = (
-        df["session_duration_sec"] * df["commands_executed"]
-    ).astype(np.float32)
-
-    # ── Multi-scale windowed aggregation features ──
-    df["_ts"] = pd.to_datetime(df["timestamp"])
-    df = df.sort_values("_ts").reset_index(drop=True)
-
-    timestamps = df["_ts"].values
-    la_vals = df["login_attempts"].values.astype(np.float32)
-    fl_vals = df["failed_logins"].values.astype(np.float32)
-    ce_vals = df["commands_executed"].values.astype(np.float32)
-    sd_vals = df["session_duration_sec"].values.astype(np.float32)
-    n = len(df)
-
-    for window_sec in [15, 30, 60]:
-        win_ns = np.timedelta64(window_sec, 's')
-        w_sess = np.zeros(n, dtype=np.float32)
-        w_login = np.zeros(n, dtype=np.float32)
-        w_fail = np.zeros(n, dtype=np.float32)
-        w_cmd = np.zeros(n, dtype=np.float32)
-        w_dur = np.zeros(n, dtype=np.float32)
-
-        for i in range(n):
-            ts_i = timestamps[i]
-            window_start = ts_i - win_ns
-            j = i
-            while j >= 0 and timestamps[j] >= window_start:
-                if la_vals[j] > 0:
-                    w_sess[i] += 1
-                    w_login[i] += la_vals[j]
-                    w_fail[i] += fl_vals[j]
-                    w_cmd[i] += ce_vals[j]
-                    w_dur[i] += sd_vals[j]
-                j -= 1
-
-        s = str(window_sec)
-        df[f"w_sess_{s}s"] = w_sess
-        df[f"w_login_{s}s"] = w_login
-        df[f"w_fail_{s}s"] = w_fail
-        df[f"w_cmd_{s}s"] = w_cmd
-        df[f"w_dur_{s}s"] = w_dur
-        df[f"w_fail_ratio_{s}s"] = np.where(
-            w_login > 0, w_fail / (w_login + eps), 0.0
-        ).astype(np.float32)
-        df[f"w_cmd_rate_{s}s"] = np.where(
-            w_dur > 0, w_cmd / (w_dur + eps), 0.0
-        ).astype(np.float32)
-
-    df.drop(columns=["_ts"], inplace=True)
-
-    return df
-
 
 def load_honeypot_csv():
     """Load the live-collected honeypot_dataset.csv and compute derived features."""
@@ -802,6 +680,8 @@ def main():
     norm_stats = {
         "mean": X_train_aug.mean(axis=0).tolist(),
         "std": X_train_aug.std(axis=0).tolist(),
+        # Saved with the models so inference_pi.py builds the same columns
+        "feature_columns": list(FEATURE_COLUMNS),
     }
     mean = np.array(norm_stats["mean"], dtype=np.float32)
     std = np.array(norm_stats["std"], dtype=np.float32)

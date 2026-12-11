@@ -4,7 +4,9 @@ IoT Honeypot ML — Inference Engine for Raspberry Pi 5
 Runtime loop:
   1. Cowrie captures SSH/Telnet attacks → cowrie_parser extracts features
   2. DS18B20 + INA219 sensors report temp & power → sensor_reader
-  3. Feature vector built → feature_engineering
+  3. Rows built like collect_data.py (one per completed session + a
+     sensor-only row per cycle); a 60 s RowHistory gives the same 43
+     features as train_models.py → feature_engineering
   4. RF + LSTM classify attack type
   5. Alerts logged to logs/
 
@@ -38,7 +40,10 @@ from utils.feature_engineering import (
     reshape_for_lstm,
     get_simulated_cowrie_features,
     get_simulated_sensor_features,
+    make_row,
+    RowHistory,
     NUM_FEATURES,
+    MODEL_FEATURE_COLUMNS,
 )
 from deployment.cowrie_parser import get_latest_features as get_cowrie_features
 from deployment.sensor_reader import get_sensor_features
@@ -106,6 +111,29 @@ def load_lstm_model():
 
     print("[LSTM] TFLite model loaded successfully")
     return interpreter, encoder, norm_stats
+
+
+def resolve_feature_columns(norm_stats: dict, name: str):
+    """
+    Work out which feature columns a model was trained on.
+
+    Returns the column list for models from train_models.py v3, or None
+    for legacy models trained on the 15 raw features (training/ v1).
+    """
+    n = len(norm_stats["mean"])
+    cols = norm_stats.get("feature_columns")
+    if cols is not None:
+        if len(cols) != n:
+            sys.exit(f"[ERROR] {name}: norm stats have {n} values but "
+                     f"{len(cols)} feature names. Retrain the models.")
+        return list(cols)
+    if n == len(MODEL_FEATURE_COLUMNS):
+        return list(MODEL_FEATURE_COLUMNS)  # v3 models saved before names were stored
+    if n == NUM_FEATURES:
+        return None                         # legacy 15-feature models
+    sys.exit(f"[ERROR] {name}: model expects {n} features, which matches no known "
+             f"feature set ({len(MODEL_FEATURE_COLUMNS)} or {NUM_FEATURES}). "
+             f"Retrain with: python train_models.py")
 
 
 # ═══════════════════════════════════════════════
@@ -212,6 +240,28 @@ def run_inference_loop(simulate: bool = False, interval: int = 10, max_cycles: i
     rf_model, rf_encoder, rf_norm = load_rf_model()
     lstm_interp, lstm_encoder, lstm_norm = load_lstm_model()
 
+    rf_cols = resolve_feature_columns(rf_norm, "RF")
+    lstm_cols = resolve_feature_columns(lstm_norm, "LSTM")
+    if (rf_cols is None) != (lstm_cols is None):
+        sys.exit("[ERROR] RF and LSTM were trained on different feature sets. "
+                 "Retrain both with: python train_models.py")
+    legacy = rf_cols is None
+
+    if legacy:
+        print("[WARN] Legacy 15-feature models detected (training/ v1). "
+              "Retrain with train_models.py for the 43-feature v3 models.")
+    else:
+        print(f"[FEATURES] {len(rf_cols)} features "
+              f"(base + ratios + 15/30/60 s windows), same as training")
+
+    # v3: rows are built exactly like collect_data.py builds the training CSV:
+    # one row per completed Cowrie session, plus one sensor-only row per cycle.
+    history = RowHistory()
+    tailer = None
+    if not legacy and not simulate:
+        from collect_data import CowrieLogTailer
+        tailer = CowrieLogTailer()
+
     cycle = 0
     try:
         while True:
@@ -222,43 +272,88 @@ def run_inference_loop(simulate: bool = False, interval: int = 10, max_cycles: i
 
             print(f"\n--- Cycle {cycle} ---")
 
-            # 1) Gather features
-            if simulate:
-                cowrie_feats = get_simulated_cowrie_features()
-                sensor_feats = get_simulated_sensor_features()
+            if legacy:
+                samples = _legacy_samples(simulate, interval)
             else:
-                cowrie_feats = get_cowrie_features(window_seconds=interval)
-                sensor_feats = get_sensor_features(simulate=False)
+                samples = _v3_samples(simulate, tailer, history, rf_cols)
 
-            # 2) Build feature vector
-            vector = build_feature_vector(cowrie_feats, sensor_feats)
+            for cowrie_feats, sensor_feats, rf_vec, lstm_vec in samples:
+                rf_label, rf_conf = predict_rf(rf_model, rf_encoder, rf_norm, rf_vec)
+                lstm_label, lstm_conf = predict_lstm(
+                    lstm_interp, lstm_encoder, lstm_norm, lstm_vec)
 
-            # 3) Run predictions
-            rf_label, rf_conf = predict_rf(rf_model, rf_encoder, rf_norm, vector)
-            lstm_label, lstm_conf = predict_lstm(lstm_interp, lstm_encoder, lstm_norm, vector)
+                result = {
+                    "timestamp": datetime.now().isoformat(),
+                    "cycle": cycle,
+                    "rf_label": rf_label,
+                    "rf_confidence": round(rf_conf, 4),
+                    "lstm_label": lstm_label,
+                    "lstm_confidence": round(lstm_conf, 4),
+                    "cowrie": cowrie_feats,
+                    "sensor": sensor_feats,
+                }
+                log_result(result)
+                print_result(result)
 
-            # 4) Build result
-            result = {
-                "timestamp": datetime.now().isoformat(),
-                "cycle": cycle,
-                "rf_label": rf_label,
-                "rf_confidence": round(rf_conf, 4),
-                "lstm_label": lstm_label,
-                "lstm_confidence": round(lstm_conf, 4),
-                "cowrie": cowrie_feats,
-                "sensor": sensor_feats,
-            }
-
-            # 5) Log and display
-            log_result(result)
-            print_result(result)
-
-            # 6) Wait
             if max_cycles == 0 or cycle < max_cycles:
                 time.sleep(interval)
 
     except KeyboardInterrupt:
         print(f"\n[Stopped] {cycle} cycles completed. Logs in {LOGS_DIR}")
+
+
+_EMPTY_COWRIE = {
+    "login_attempts": 0, "failed_logins": 0, "unique_usernames": 0,
+    "unique_passwords": 0, "commands_executed": 0, "session_duration_sec": 0.0,
+    "unique_src_ips": 0, "src_port_mean": 0.0, "dst_port": 2222,
+}
+
+
+def _v3_samples(simulate, tailer, history, feature_columns):
+    """
+    Build this cycle's rows and their model features.
+
+    Returns [(cowrie_feats, sensor_feats, rf_vector, lstm_vector), ...]
+    with one entry per completed session, or a single sensor-only entry
+    when no session finished this cycle.
+    """
+    now = datetime.now()
+    if simulate:
+        sensor_feats = get_simulated_sensor_features()
+        n_sessions = int(np.random.choice([0, 1, 1, 2, 3]))
+        sessions = [(get_simulated_cowrie_features(), now) for _ in range(n_sessions)]
+    else:
+        tailer.poll()
+        sensor_feats = get_sensor_features(simulate=False)
+        sessions = tailer.drain_completed()
+
+    # Session rows carry their own timestamp and the current sensor reading,
+    # like collect_data.py; the hour comes from the processing time.
+    new_rows, cowrie_list = [], []
+    for cowrie_feats, session_ts in sessions:
+        new_rows.append(make_row(session_ts, cowrie_feats, sensor_feats, hour=now.hour))
+        cowrie_list.append(cowrie_feats)
+    sensor_row = make_row(now, {}, sensor_feats)
+    new_rows.append(sensor_row)
+    cowrie_list.append(_EMPTY_COWRIE)
+
+    X = history.feature_matrix(new_rows, feature_columns)
+
+    # Report every session; report the sensor-only row only on quiet cycles.
+    picks = list(range(len(sessions))) or [len(new_rows) - 1]
+    return [(cowrie_list[i], sensor_feats, X[i:i + 1], X[i:i + 1]) for i in picks]
+
+
+def _legacy_samples(simulate, interval):
+    """Old 15-feature path for models trained by training/ (v1)."""
+    if simulate:
+        cowrie_feats = get_simulated_cowrie_features()
+        sensor_feats = get_simulated_sensor_features()
+    else:
+        cowrie_feats = get_cowrie_features(window_seconds=interval)
+        sensor_feats = get_sensor_features(simulate=False)
+    vector = build_feature_vector(cowrie_feats, sensor_feats)
+    return [(cowrie_feats, sensor_feats, vector, vector)]
 
 
 # ═══════════════════════════════════════════════
